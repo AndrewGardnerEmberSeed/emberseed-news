@@ -1,0 +1,102 @@
+[
+  {
+    "headline": "ASIC releases audio of AI cold caller pitching super",
+    "summary": "ASIC, the corporate regulator, has released audio of an AI voice bot cold-calling Australians about a free super health check. The bots are designed to generate leads for financial firms, funnelling people toward advisers who may encourage them to switch super funds. ASIC says some lead generators risked misleading conduct, though cold calls and AI use in them are legal. The regulator warns that the bigger the scale, the greater the potential for consumer harm.",
+    "why_it_matters": "If your business uses AI to make calls, tell people it's a bot. Australia has no standalone AI transparency law, but ASIC is watching for deceptive conduct.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+    "source_name": "The Guardian",
+    "also_reported_by": [
+      "ABC News"
+    ],
+    "slug": "2026-12-01-asic-releases-audio-of-ai-cold-caller-pitching-super",
+    "edition_published": "2026-12-01T01:27:00+10:30"
+  },
+  {
+    "headline": "AWS adds AI-native Docs, Sheets and Slides to Quick",
+    "summary": "Amazon Web Services has launched Quick Docs, Quick Sheets and Quick Slides, AI-native office apps that it offers as alternatives to Microsoft Word, Excel and PowerPoint. Quick Docs opens in preview in December, with Sheets and Slides following in January 2027. AWS says AI agents can update files, leave comments and make tracked changes, and a visible cursor shows where each agent is working. Employees need an AWS Quick subscription, which TechCrunch reports starts at US$20 per user a month.",
+    "why_it_matters": "If your team uses Microsoft 365, you can import Word, Excel and PowerPoint files, but you'd need an AWS Quick subscription from US$20 per user a month. Australian availability is not yet announced.",
+    "category": "New models",
+    "source_url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "TechCrunch",
+      "CNBC Technology"
+    ],
+    "slug": "2026-12-01-aws-adds-ai-native-docs-sheets-and-slides-to-quick",
+    "edition_published": "2026-12-01T01:27:00+10:30"
+  },
+  {
+    "headline": "Australian Retirement Trust pilots AI call quality checks",
+    "summary": "Australian Retirement Trust, one of Australia's largest super funds, has started a pilot of AI quality assurance in its contact centre, aiming to review every call rather than a sample. General manager Helen Crossan told the Genesys Xperience APAC summit in Sydney that the fund has briefly paused the proof-of-concept to address what it found. She said only routine requests, such as looking up a unique superannuation identifier, should be automated, while stressful calls stay with people.",
+    "why_it_matters": "If your business takes phone enquiries, automate only simple lookups and keep stressful calls with people. Reviewing every call may surface more issues than sampling, so budget time to act on them.",
+    "category": "Business",
+    "source_url": "https://www.itnews.com.au/news/australian-retirement-trust-pilots-ai-for-call-quality-assurance-checks-630524?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+    "source_name": "iTnews",
+    "also_reported_by": [],
+    "slug": "2026-12-01-australian-retirement-trust-pilots-ai-call-quality-checks",
+    "edition_published": "2026-12-01T01:27:00+10:30"
+  },
+  {
+    "headline": "Apple signs news publisher deals for Siri AI",
+    "summary": "Apple has signed commercial partnerships with a broad range of news publishers to feed their reporting into Siri AI's answers. Announced on 30 November, the program starts with outlets including the Associated Press, BBC, CNN, The Guardian and the Australian Broadcasting Corporation, with more to follow. Financial terms were not disclosed. Siri AI already links to the sources behind its answers, so readers can visit the original publisher's site.",
+    "why_it_matters": "If your customers use Siri for quick questions, answers may soon cite reporting from outlets like the ABC and link back to them. The sources don't say when this reaches Australian users.",
+    "category": "Industry",
+    "source_url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "Apple Newsroom"
+    ],
+    "slug": "2026-12-01-apple-signs-news-publisher-deals-for-siri-ai",
+    "edition_published": "2026-12-01T01:27:00+10:30"
+  },
+  {
+    "headline": "Black Friday spending climbs as shoppers try AI agents",
+    "summary": "ANZ Bank says its customers made over 25 million transactions worth more than A$2 billion during Black Friday. Shopify's survey found 62 per cent of Australians expect to use AI for holiday shopping. Some 29 per cent are using AI agents, tools that act on a user's behalf, to find deals. Australian Competition and Consumer Commission chair Gina Cass-Gottlieb has warned that an AI tool \"can sound confident and certain despite being wrong\".",
+    "why_it_matters": "If you sell online, check that your prices and product details are easy to read, because AI shopping agents can struggle with many websites.",
+    "category": "Trends",
+    "source_url": "https://ia.acs.org.au/article/2026/australians-splash-billions-on-black-friday-sales-.html",
+    "source_name": "Information Age",
+    "also_reported_by": [],
+    "slug": "2026-12-01-black-friday-spending-climbs-as-shoppers-try-ai-agents",
+    "edition_published": "2026-12-01T01:27:00+10:30"
+  },
+  {
+    "headline": "Equity urges UK personality rights against AI deepfakes",
+    "summary": "Equity, the performers' union, is urging the UK government to introduce \"personality rights\" over voices and likenesses. More than two dozen signatories, including Cate Blanchett, Kate Winslet and Ian McKellen, back the open letter. The letter accuses AI companies of \"industrial-scale theft of artistic works\". The Department for Digital, Culture, Media and Sport says it will consult on \"digital replicas\" before the end of the year.",
+    "why_it_matters": "If your business makes AI voice or image copies of staff or customers, get written consent first. The UK rules are still being consulted on, and the sources say nothing about Australian law.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+    "source_name": "The Guardian",
+    "also_reported_by": [
+      "Deadline"
+    ],
+    "slug": "2026-12-01-equity-urges-uk-personality-rights-against-ai-deepfakes",
+    "edition_published": "2026-12-01T01:27:00+10:30"
+  },
+  {
+    "headline": "Graduates rethink careers as AI job fears grow",
+    "summary": "ABC News reports that young Australians are factoring AI into their career choices. Arts graduate Mia Davidson is now studying midwifery, a people-focused job she chose partly over concerns about AI. A July 2026 federal government report found AI had not yet caused widespread job losses, but flagged accountants, administrators, programmers and marketers as exposed to automation. It rated many trade roles, including plumbers, carpenters and electricians, at the lowest risk of replacement.",
+    "why_it_matters": "If you hire for admin, accounting or marketing roles, a federal report lists those jobs as exposed to automation. Factor that into your staffing plans.",
+    "category": "Trends",
+    "source_url": "https://www.abc.net.au/news/2026-11-30/picking-a-career-in-the-age-of-ai/107390158",
+    "source_name": "ABC News",
+    "also_reported_by": [],
+    "slug": "2026-12-01-graduates-rethink-careers-as-ai-job-fears-grow",
+    "edition_published": "2026-12-01T01:27:00+10:30"
+  },
+  {
+    "headline": "Nvidia's Jensen Huang faces Congress over China concerns",
+    "summary": "Nvidia CEO Jensen Huang faces US lawmakers this week, starting with a closed-door House session on Tuesday 1 December. According to The Verge, questions will cover his relationship with Alice Huang, who is alleged to have spied for China; Beijing denies the espionage claims. General counsel Tim Teter faces a closed-door session on Wednesday, and Huang testifies at a public Senate Banking Committee hearing on Thursday. Nvidia's board says there is no evidence national security was put at risk, and three investigations remain ongoing.",
+    "why_it_matters": "If your business relies on AI services built on Nvidia chips, leadership and export-rule uncertainty could shift quickly. The investigations remain open, so no outcome is certain yet.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "BBC Technology",
+      "CNBC Technology"
+    ],
+    "slug": "2026-12-01-nvidia-s-jensen-huang-faces-congress-over-china-concerns",
+    "edition_published": "2026-12-01T01:27:00+10:30"
+  }
+]
