@@ -1,0 +1,111 @@
+[
+  {
+    "headline": "Anthropic delays next model as Amodei proposes AI speed limit",
+    "summary": "Anthropic CEO Dario Amodei has published an essay calling for laws to slow frontier AI development. The company will delay pretraining its next model by at least six weeks, from November to January, to strengthen security and alignment. Amodei also proposes a 60 to 90 day waiting period before AI firms use a frontier model to build successors, plus mandatory government or third-party testing. CivAI's Andrew Yoon argues the proposed limits are still too fast.",
+    "why_it_matters": "If you rely on Claude or plan around a new model in early 2027, allow for possible delays. These are still proposals, so nothing changes for your obligations yet.",
+    "category": "Safety & policy",
+    "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "The Verge",
+      "Ars Technica",
+      "The Decoder",
+      "InnovationAus",
+      "CNBC Technology"
+    ],
+    "slug": "2026-12-02-anthropic-delays-next-model-as-amodei-proposes-ai-speed-limi",
+    "edition_published": "2026-12-02T01:20:00+10:30"
+  },
+  {
+    "headline": "Anthropic's encryption research doesn't break today's security",
+    "summary": "Anthropic says its new cryptography papers, published 30 November, do not threaten encryption used today. The research describes a faster way to attack two post-quantum standards, though only at very large key sizes. A 21-member panel, the Cryptography Incident Review Group, says the attack falls far short of threatening NIST standards. The papers don't support weekend rumours that RSA-2048 had been broken.",
+    "why_it_matters": "These findings don't threaten today's encryption, so there's no immediate emergency. The cryptographers' group still urges the industry to keep moving to post-quantum encryption, so ask your IT provider for its plan.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "Wired",
+      "MIT Technology Review",
+      "The Guardian",
+      "BBC Technology",
+      "CNBC Technology",
+      "The Decoder",
+      "iTnews"
+    ],
+    "slug": "2026-12-02-anthropic-s-encryption-research-doesn-t-break-today-s-securi",
+    "edition_published": "2026-12-02T01:20:00+10:30"
+  },
+  {
+    "headline": "Bunnings to reintroduce facial recognition across most Australian stores",
+    "summary": "Bunnings will reintroduce facial recognition across most of its Australian stores, starting in South Australia in February 2027 and Victoria from mid-2027. The Administrative Review Tribunal overturned most of the privacy regulator's October 2024 finding against its earlier trial, though it upheld breaches on transparency and notification. Bunnings says it recorded 8066 threatening or violent incidents in 2025-26, up 161 percent since 2021-22. Every entrant's face is checked against offender watchlists, and non-matches are deleted within two seconds.",
+    "why_it_matters": "If you run CCTV, note that the tribunal still upheld breaches on transparency and notification. Review what you tell customers before adding any face-scanning tool.",
+    "category": "Safety & policy",
+    "source_url": "https://www.innovationaus.com/bunnings-goes-national-with-facial-recognition-after-privacy-win/",
+    "source_name": "InnovationAus",
+    "also_reported_by": [
+      "iTnews"
+    ],
+    "slug": "2026-12-02-bunnings-to-reintroduce-facial-recognition-across-most-austr",
+    "edition_published": "2026-12-02T01:20:00+10:30"
+  },
+  {
+    "headline": "Valve cancels February Steam Next Fest as submissions surge",
+    "summary": "Valve has cancelled the February 2027 Steam Next Fest, its weeklong showcase of indie game demos. The company cites \"a substantial increase in games\" on Steam, which has slowed its review process and new-partner onboarding. Valve says it is hiring staff and building new tools, and the June 2027 event is still planned. Developers registered for February will be automatically deregistered. Valve doesn't mention AI directly, but a Reddit analysis reported by Ars Technica found nearly half of October 2026 releases disclosed AI-generated content.",
+    "why_it_matters": "If you plan a Steam game launch, allow extra time for review, which Valve admits is running late. A release between February and June won't qualify for the June Next Fest.",
+    "category": "Gaming & entertainment",
+    "source_url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "Ars Technica",
+      "GamesIndustry.biz"
+    ],
+    "slug": "2026-12-02-valve-cancels-february-steam-next-fest-as-submissions-surge",
+    "edition_published": "2026-12-02T01:20:00+10:30"
+  },
+  {
+    "headline": "SpaceXSI folds Cursor into Grok Build brand",
+    "summary": "SpaceXSI is merging Cursor and its Grok Build tools under one name. Cursor, bought in August for US$60 billion according to The Decoder, is now the Grok Build desktop app. The terminal tool keeps its interface but now runs Cursor's software to coordinate agents, and supports Anthropic and Google models. OpenAI had planned to cut Cursor's access on 12 November, but has temporarily extended it, with no end date given.",
+    "why_it_matters": "If your team tags Cursor in Slack or GitHub, switch to @Build from 7 December. SpaceX says existing command-line and API automations will keep working.",
+    "category": "Industry",
+    "source_url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+    "source_name": "Engadget",
+    "also_reported_by": [
+      "The Decoder"
+    ],
+    "slug": "2026-12-02-spacexsi-folds-cursor-into-grok-build-brand",
+    "edition_published": "2026-12-02T01:20:00+10:30"
+  },
+  {
+    "headline": "Mistral lifts Voxtral transcription to 53 languages",
+    "summary": "Mistral AI has published the technical details of its Voxtral Transcribe 3 speech-to-text models. The language list rises from nine and 13 in earlier versions to 53, including 22 official EU languages. Mistral says its Small model outperforms Whisper large-v3 and Gemini 3.5 Transcribe on the FLEURS benchmark. The Mini model costs $0.003 a minute (the post doesn't state the currency) and handles audio up to 60 minutes, and both models can label speakers and recognise custom terms.",
+    "why_it_matters": "If your team transcribes meetings or customer calls, compare the Mini price with your current tool. The post gives no Australian pricing or availability, so check before you switch.",
+    "category": "New models",
+    "source_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+    "source_name": "Mistral AI news",
+    "also_reported_by": [],
+    "slug": "2026-12-02-mistral-lifts-voxtral-transcription-to-53-languages",
+    "edition_published": "2026-12-02T01:20:00+10:30"
+  },
+  {
+    "headline": "David Fincher defends AI use in Cliff Booth film",
+    "summary": "Director David Fincher defends his generative AI use in The Further Mis-Adventures of Cliff Booth, a follow-up to Quentin Tarantino's Once Upon a Time in Hollywood. Speaking to the Telegraph, Fincher said AI made Brad Pitt's wig move like real hair. Full-body scans also let his team add two actors' walking movements to a beach scene shot before the scans were available. He says he doesn't understand the backlash, and that cinema must embrace technology that lets film-makers take risks.",
+    "why_it_matters": "If you make videos or product photos, some customers may object to AI edits, so decide upfront how you'll disclose them.",
+    "category": "Gaming & entertainment",
+    "source_url": "https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-02-david-fincher-defends-ai-use-in-cliff-booth-film",
+    "edition_published": "2026-12-02T01:20:00+10:30"
+  },
+  {
+    "headline": "Oxford Languages crowns 'slopaganda' its 2026 word of the year",
+    "summary": "Oxford University Press has named 'slopaganda', a blend of AI slop and propaganda, its 2026 word of the year. Oxford says use of the term rose 1,300 per cent in relative frequency on last year, though it dates back to the 1920s. Oxford Languages president Casper Grathwohl says the word captures concerns about AI content that is emotionally persuasive and produced at speed and scale. Unlike deepfakes meant to deceive, he says, slopaganda often uses absurd images to provoke reactions that shape views.",
+    "why_it_matters": "If your business posts marketing online, the word signals growing public wariness of AI-made imagery, so check what goes out under your name.",
+    "category": "Trends",
+    "source_url": "https://www.abc.net.au/news/2026-12-01/slopaganda-named-oxford-2026-word-of-the-year/107446432",
+    "source_name": "ABC News",
+    "also_reported_by": [],
+    "slug": "2026-12-02-oxford-languages-crowns-slopaganda-its-2026-word-of-the-year",
+    "edition_published": "2026-12-02T01:20:00+10:30"
+  }
+]
