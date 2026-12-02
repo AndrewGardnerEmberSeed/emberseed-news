@@ -1,0 +1,106 @@
+[
+  {
+    "headline": "OpenAI opens Dots agents to ChatGPT Plus subscribers",
+    "summary": "OpenAI has opened its Dots personal agents to ChatGPT Plus subscribers, who pay US$20 a month. Dots launched in September for Pro users, who pay from US$100 a month, and for Business Premium and Enterprise customers. The agents are also reaching the UK, Switzerland and the European Economic Area. ChatGPT Wallet, which lets Dots make purchases, stays US-only for Plus and Pro users.",
+    "why_it_matters": "If your team already pays for ChatGPT Plus, you can trial Dots on one repetitive job, such as chasing follow-ups. Australian availability isn't yet announced, so hold off on planning around it.",
+    "category": "New models",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "TechCrunch",
+      "The Decoder"
+    ],
+    "slug": "2026-12-03-openai-opens-dots-agents-to-chatgpt-plus-subscribers",
+    "edition_published": "2026-12-03T01:20:00+10:30"
+  },
+  {
+    "headline": "Google folds Preferred Sources into Favorites, adds AI click data",
+    "summary": "Google is merging its Preferred Sources and Discover Follows features into one Favorites feature across Search, Discover and AI Mode. Google says Preferred Sources usage grew sevenfold this year, and people are twice as likely to click through to chosen sites. Search Console now shows publishers clicks and click-through rates from AI Overviews and AI Mode. Axios reported in July that Google Search traffic to publishers was down 34 per cent over the past year, and 40.2 per cent by October.",
+    "why_it_matters": "If your business has a website, Search Console now shows clicks from AI Overviews and AI Mode, so you can see whether those features send you visitors.",
+    "category": "Industry",
+    "source_url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "TechCrunch",
+      "The Decoder"
+    ],
+    "slug": "2026-12-03-google-folds-preferred-sources-into-favorites-adds-ai-click",
+    "edition_published": "2026-12-03T01:20:00+10:30"
+  },
+  {
+    "headline": "Meta prices its Muse Charm AI gadget at US$299",
+    "summary": "Meta has put its Muse Charm AI gadget on sale at US$299, and buyers can order it by asking the Muse assistant. The stopwatch-sized device pairs with the Muse AI agent and runs for up to 24 hours on battery. It is due in Meta's stores as early as Thursday, according to Bloomberg, and works with iPhone and Android. In the US it includes a year of Verizon 5G service; Australian pricing and availability are not yet announced.",
+    "why_it_matters": "If you're keen on hands-free AI, check the cost first: it's an extra US$299 device, and no Australian launch has been confirmed.",
+    "category": "New models",
+    "source_url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "TechCrunch",
+      "CNBC Technology",
+      "The Decoder"
+    ],
+    "slug": "2026-12-03-meta-prices-its-muse-charm-ai-gadget-at-us-299",
+    "edition_published": "2026-12-03T01:20:00+10:30"
+  },
+  {
+    "headline": "Google reportedly plans to make Search a personal AI agent",
+    "summary": "Google reportedly plans to turn Search into a personal AI agent for 2027 and beyond, according to Business Insider. The outlet viewed an internal roadmap from Search head Liz Reid, which describes combining search with a chatbot and agent to help with learning, advice and action. The system could send emails, shop or call businesses, drawing on interests, subscriptions and apps, with user consent. Google declined to comment to Business Insider.",
+    "why_it_matters": "The plans run to 2027, and no Australian timing has been given. If customers use Google to shop or book, an AI agent may contact your business for them, so keep listings and contact details accurate.",
+    "category": "Industry",
+    "source_url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "The Decoder"
+    ],
+    "slug": "2026-12-03-google-reportedly-plans-to-make-search-a-personal-ai-agent",
+    "edition_published": "2026-12-03T01:20:00+10:30"
+  },
+  {
+    "headline": "Amazon releases Ergo, its first open-weight AI model",
+    "summary": "Amazon has released Ergo, its first in-house open-weight AI model, announced at its re:Invent conference in Las Vegas on 1 December. The 1.1 trillion-parameter model is built for long, multi-step tasks, such as coding. Amazon says it generates more than 400 output tokens per second, the chunks of text AI firms bill by, through Bedrock, its AI service, on its Trainium3 chips. A turbo mode reaches 2,200. Pricing and Australian availability are not yet announced.",
+    "why_it_matters": "If you use AWS, Ergo is a possible alternative to Claude or GPT for multi-step work. Check Australian pricing before you budget, as none has been announced.",
+    "category": "New models",
+    "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "Wired",
+      "CNBC Technology",
+      "The Decoder"
+    ],
+    "slug": "2026-12-03-amazon-releases-ergo-its-first-open-weight-ai-model",
+    "edition_published": "2026-12-03T01:20:00+10:30"
+  },
+  {
+    "headline": "ATO trials AI smart search in two phases",
+    "summary": "The Australian Taxation Office is trialling AI smart search in two phases until mid-February. The beta site runs until 18 December, then the main ATO site hosts the tool from 11 January to 12 February, with a legacy version available. The AI tool returns matching pages and summaries, which users should check against official ATO content. Users should not enter personal information, as data may be processed overseas.",
+    "why_it_matters": "If you or your staff use the ATO website, keep personal details out of AI search and check its summaries against official pages.",
+    "category": "Safety & policy",
+    "source_url": "https://www.itnews.com.au/news/ato-to-trial-ai-smart-search-in-two-phases-630787?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+    "source_name": "iTnews",
+    "also_reported_by": [],
+    "slug": "2026-12-03-ato-trials-ai-smart-search-in-two-phases",
+    "edition_published": "2026-12-03T01:20:00+10:30"
+  },
+  {
+    "headline": "NICE backs AI heart-risk test for English patients",
+    "summary": "The health guidance body NICE recommends CaRi-Heart, an AI tool that spots hidden heart inflammation, for English patients who have a cardiac CT scan after chest pain. Experts say it gives a personalised risk score, useful because 3% of patients whose scans show no major narrowing still suffer heart attacks. In an NHS England study of 1,600 people, about half were prescribed a statin for the first time or had a higher dose. Experts say the rollout could prevent thousands of avoidable heart attacks, strokes and deaths.",
+    "why_it_matters": "If you're in Australia, this guidance doesn't apply: it covers England only, and the source mentions no local plans.",
+    "category": "Applications",
+    "source_url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-03-nice-backs-ai-heart-risk-test-for-english-patients",
+    "edition_published": "2026-12-03T01:20:00+10:30"
+  },
+  {
+    "headline": "Jio and Accenture form US$480M enterprise AI venture",
+    "summary": "Jio Platforms, a subsidiary of Reliance Industries, is teaming with Accenture on a US$480 million AI joint venture. Each company commits US$240 million, and the venture is expected to start operating by mid-to-late 2027. It will build AI products that automate enterprise operations in the US and Europe, first tested inside Reliance's telecom, retail and energy businesses. Senthil Ramani, formerly Accenture's chief offerings and products officer, will lead the company. Plans for Australia are not yet announced.",
+    "why_it_matters": "If you run a business on enterprise software, this venture promises AI that sits on your existing systems. Pricing hasn't been disclosed, so ask about costs early.",
+    "category": "Industry",
+    "source_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [],
+    "slug": "2026-12-03-jio-and-accenture-form-us-480m-enterprise-ai-venture",
+    "edition_published": "2026-12-03T01:20:00+10:30"
+  }
+]
