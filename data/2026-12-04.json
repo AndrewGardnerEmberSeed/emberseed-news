@@ -1,0 +1,104 @@
+[
+  {
+    "headline": "Tech giants urge faster move to new encryption standards",
+    "summary": "Eight tech firms, including Amazon, Apple, Google and OpenAI, back US advice to move to new encryption standards quickly. It follows an NSA warning about recent, unspecified AI discoveries that it says threaten systems guarding sensitive data. CISA says recent AI advances do not pose an immediate, widespread threat to current cryptography. Anthropic says its models flagged weaknesses in post-quantum systems rather than breaking them.",
+    "why_it_matters": "Your banks and software providers are expected to make the switch, so keep devices and apps updated. Australian timelines are not yet announced.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "Engadget",
+      "The Guardian",
+      "BBC Technology",
+      "CNBC Technology",
+      "The Decoder",
+      "InnovationAus",
+      "iTnews"
+    ],
+    "slug": "2026-12-04-tech-giants-urge-faster-move-to-new-encryption-standards",
+    "edition_published": "2026-12-04T01:20:00+10:30"
+  },
+  {
+    "headline": "Inland Fireworks loses review after ChatGPT gives wrong address",
+    "summary": "Parkes fireworks business Inland Fireworks has lost its bid to overturn SafeWork NSW's seizure of A$80,000 worth of imported stock. According to the published decision, the company turned to ChatGPT for lodging guidance, and the chatbot gave an incorrect email address. The NSW Industrial Relations Commission dismissed the review application for missing its 28-day deadline. The business now faces potential destruction costs of more than A$100,000.",
+    "why_it_matters": "If your team uses ChatGPT or similar tools for government forms or appeals, check contact details and deadlines against the official website. A wrong address can cost you the right to appeal.",
+    "category": "Business",
+    "source_url": "https://www.abc.net.au/news/2026-12-03/parkes-fireworks-business-chatgpt-safework-legal-challenge/107446262",
+    "source_name": "ABC News",
+    "also_reported_by": [],
+    "slug": "2026-12-04-inland-fireworks-loses-review-after-chatgpt-gives-wrong-addr",
+    "edition_published": "2026-12-04T01:20:00+10:30"
+  },
+  {
+    "headline": "Google launches faster Gemini 4 Live voice model",
+    "summary": "Google has launched Gemini 4 Live, a voice model it says responds more than three times faster than its predecessor. A new proactive video option lets developers have it speak up when a live camera feed or screen changes. Google says Aira, a service connecting blind and low-vision users with remote interpreters, is testing it to describe surroundings. Gemini 4 Live Translate cuts translation start-up time to under two seconds across more than 70 languages. Audio input pricing is unchanged at US$3 per million tokens, and Australian availability has not yet been announced.",
+    "why_it_matters": "If you use or test voice tools for customers, faster replies may matter, and the audio price hasn't changed. Australian access isn't confirmed, so check before planning.",
+    "category": "New models",
+    "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "Ars Technica",
+      "The Decoder"
+    ],
+    "slug": "2026-12-04-google-launches-faster-gemini-4-live-voice-model",
+    "edition_published": "2026-12-04T01:20:00+10:30"
+  },
+  {
+    "headline": "Labor's AI copyright laws slip into 2027",
+    "summary": "Guardian Australia understands Labor's draft AI laws, covering datacentres, copyright and privacy, won't be released this year. Albanese had pledged to release the package by year's end, and it is now expected in early 2027. Shadow arts minister Angie Bell says big tech 'hasn't made a convincing case' for changing copyright law. Nationals senator Ross Cadell says he has not yet seen a copyright model that protects property rights.",
+    "why_it_matters": "If your business uses AI tools or publishes creative work, don't plan around new copyright rules yet. Draft laws aren't expected until early 2027, and the Coalition has not settled its position.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-04-labor-s-ai-copyright-laws-slip-into-2027",
+    "edition_published": "2026-12-04T01:20:00+10:30"
+  },
+  {
+    "headline": "Instagram restricts unlabelled realistic AI content from recommendations",
+    "summary": "Meta says Instagram and Facebook will stop recommending unlabelled realistic AI images, videos and audio. Creators who skip the label see reduced reach, and repeat offenders can be excluded from recommendations altogether. On Facebook, the \"AI creator\" tag becomes \"AI-generated Page\", and Instagram warns creators before posting when AI signals appear. Meta admits its detection is imperfect, so creators can request a review of flagged posts.",
+    "why_it_matters": "If you post AI-made photos, video or audio that could pass as real, label them or your reach will drop. Clearly stylised work like cartoons, and minor AI edits, don't need a label.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "TechCrunch",
+      "Engadget"
+    ],
+    "slug": "2026-12-04-instagram-restricts-unlabelled-realistic-ai-content-from-rec",
+    "edition_published": "2026-12-04T01:20:00+10:30"
+  },
+  {
+    "headline": "Microsoft's buyout offer to 60,000 staff nears deadline",
+    "summary": "Microsoft's voluntary exit offer, announced 26 October, covers about 60,000 staff in the US, Canada, India and the UK. It pays standard severance, with no age or tenure requirement. US staff have until 9 December to accept, and Microsoft expects under 5% of eligible employees to take it. Gartner estimates 5% to 7% could accept, and says the aim is redirecting talent toward AI, not just cutting costs.",
+    "why_it_matters": "If you plan staff cuts to fund AI, plan for lost knowledge first. Gartner cautions that expecting fewer people to handle the same workload can lead to burnout.",
+    "category": "Business",
+    "source_url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-04-microsoft-s-buyout-offer-to-60-000-staff-nears-deadline",
+    "edition_published": "2026-12-04T01:20:00+10:30"
+  },
+  {
+    "headline": "Automattic buys Miles, an AI website design agent",
+    "summary": "WordPress.com parent Automattic said on 3 December it has acquired Miles, an AI design agent for WordPress. Miles turns a text prompt, an existing website or a document into a design brief, then suggests themes, tones, imagery and layouts. Users can keep refining the design and export it as an editable block-based WordPress theme. Automattic CEO Matt Mullenweg said in a blog post that Miles creator Andy Peatling, who left the company in 2025, will keep building the product. The deal comes amid executive departures, boardroom drama and layoffs at Automattic.",
+    "why_it_matters": "If you run a WordPress website, AI-assisted redesigns may soon be easier to get. The report gives no pricing or Australian availability, so check before you plan around it.",
+    "category": "Industry",
+    "source_url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [],
+    "slug": "2026-12-04-automattic-buys-miles-an-ai-website-design-agent",
+    "edition_published": "2026-12-04T01:20:00+10:30"
+  },
+  {
+    "headline": "Business Insider cuts about a quarter of staff",
+    "summary": "Business Insider plans to cut about 25% of its workforce, its third round of job cuts this year. The Guardian reports the cuts come amid falling site traffic and the rise of AI. CEO Christian Baesler told staff in an internal memo that the company is becoming smaller. It plans a \"franchise\" model built around specialist journalists, plus a premium subscription tier in Q1. Earlier cuts this year hit 20 product and tech roles in September and 5% of newsroom staff in May.",
+    "why_it_matters": "If your sales depend on website visits, track your traffic monthly. A slide like Business Insider's can build quickly, so spot it early and adjust.",
+    "category": "Business",
+    "source_url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-04-business-insider-cuts-about-a-quarter-of-staff",
+    "edition_published": "2026-12-04T01:20:00+10:30"
+  }
+]
