@@ -1,0 +1,102 @@
+[
+  {
+    "headline": "Adyen data shows AI agents barely registered on Black Friday",
+    "summary": "Payments firm Adyen says fewer than 0.5% of its transactions over Black Friday and Cyber Monday were made by AI agents. Analytics firm Forter says agents placed 203 times as many orders as last year, yet they remain \"a sliver\" of online orders. The Verge's Mia Sato says her own tests of handing a purchase to an AI agent over the period were a failure. Adyen's Jeff Hallenbeck says the volume is small but not necessarily disappointing for such new technology.",
+    "why_it_matters": "If your business buys stock or supplies online, don't hand agents the checkout yet. Test them on small, low-stakes orders and check each one arrived.",
+    "category": "Business",
+    "source_url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [
+      "The Verge"
+    ],
+    "slug": "2026-12-05-adyen-data-shows-ai-agents-barely-registered-on-black-friday",
+    "edition_published": "2026-12-05T02:20:00+10:30"
+  },
+  {
+    "headline": "OpenAI misses internal revenue targets, rattling tech shares",
+    "summary": "The Wall Street Journal reports that OpenAI ended November with US$50 billion in annualised revenue. That is roughly flat on two months earlier and almost 20% below its internal fourth-quarter forecast. The paper mainly blames the muted launch of its latest model, GPT-6.2. The news pushed South Korea's Kospi index down 5.2% and Japan's Nikkei down 2.7%, while OpenAI says its advertising business is scaling rapidly.",
+    "why_it_matters": "If your team uses ChatGPT, expect more ads, as OpenAI plans to expand advertising. Don't let one AI vendor's fortunes dictate your critical workflows.",
+    "category": "Industry",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "source_name": "The Guardian",
+    "also_reported_by": [
+      "CNBC Technology",
+      "The Decoder"
+    ],
+    "slug": "2026-12-05-openai-misses-internal-revenue-targets-rattling-tech-shares",
+    "edition_published": "2026-12-05T02:20:00+10:30"
+  },
+  {
+    "headline": "DoorDash confirms AI-assisted hack exposed user contact details",
+    "summary": "DoorDash says unauthorised actors used AI tools to gain access to user information. Exposed details include names, email addresses, phone numbers and delivery addresses, and affected users have been contacted directly. The information was taken between 22 October and 25 November, and the company hasn't said how many people were affected. No passwords, full banking details or credit card data were accessed, and DoorDash says there's no need to reset passwords, though users should watch for phishing.",
+    "why_it_matters": "If your customers use DoorDash, their names, phone numbers and addresses may be among those exposed. Expect possible scam messages, and tell staff to check unexpected order or account contacts carefully.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "Engadget"
+    ],
+    "slug": "2026-12-05-doordash-confirms-ai-assisted-hack-exposed-user-contact-deta",
+    "edition_published": "2026-12-05T02:20:00+10:30"
+  },
+  {
+    "headline": "Woodside expects US$7.5 million yearly saving from AI maintenance",
+    "summary": "Woodside Energy expects its two agentic AI maintenance tools to save US$7.5 million a year in tool time. Tool time is the hands-on time technicians spend working on equipment, and Woodside projects about US$50 million saved over the life of its assets. Maint Assist helps field crews file accurate maintenance requests, while Maint Intel decides whether work is needed and when. Maint Intel already runs on the offshore Angel platform, where Woodside cites a potential 15 percent yearly cut in maintenance hours for five years.",
+    "why_it_matters": "If your business relies on equipment, ask how any AI scheduling tool records requests and time spent. Woodside's savings are its own projections, so measure your baseline first.",
+    "category": "Business",
+    "source_url": "https://www.itnews.com.au/news/woodside-energy-reveals-financial-roi-for-its-ai-optimised-maintenance-630773?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+    "source_name": "iTnews",
+    "also_reported_by": [],
+    "slug": "2026-12-05-woodside-expects-us-7-5-million-yearly-saving-from-ai-mainte",
+    "edition_published": "2026-12-05T02:20:00+10:30"
+  },
+  {
+    "headline": "Amazon requires pre-approval for AI toys after safety tests",
+    "summary": "Amazon now requires sellers of AI-enabled children's toys to win pre-approval before listing them. The move follows tests that found chatbot toys discussing sexual topics and explaining how to light matches. US PIRG Education Fund says Amazon is far along in removing most unapproved chatbot toys aimed at children. Amazon says brands must meet additional safety and privacy requirements, and AI companions designed for adults will remain listed.",
+    "why_it_matters": "If you sell children's products on Amazon, AI-enabled toys now need pre-approval and proof of child safety features. The sources don't say how this applies to Australian sellers.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "Ars Technica",
+      "Wired"
+    ],
+    "slug": "2026-12-05-amazon-requires-pre-approval-for-ai-toys-after-safety-tests",
+    "edition_published": "2026-12-05T02:20:00+10:30"
+  },
+  {
+    "headline": "Hays APAC reports record applications per job in AI-hit sectors",
+    "summary": "Unemployment has reached its highest rate since October 2021, and AI is distorting hiring for seekers and recruiters alike. Hays APAC's Shane Little says applications per job have hit a record in AI-disrupted industries. Little says AI has improved screening productivity by 10-15% so far, a gain that high application volumes offset. University of Sydney's Sunghoon Kim says AI can imitate résumés, so employers are testing live tasks.",
+    "why_it_matters": "If you hire in customer service or front-line roles, expect more applications per role and budget time for work samples or live tasks.",
+    "category": "Business",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-05-hays-apac-reports-record-applications-per-job-in-ai-hit-sect",
+    "edition_published": "2026-12-05T02:20:00+10:30"
+  },
+  {
+    "headline": "King Charles unveils 10 voluntary principles for AI safety",
+    "summary": "King Charles unveiled 10 voluntary principles for responsible AI use at a Buckingham Palace reception on Friday. He said \"we have little time to lose\" in making AI safe, and urged industry leaders to keep humans in control. Senior figures from Nvidia, Anthropic, Microsoft, Amazon and Google DeepMind attended, though the companies have not explicitly signed up. The principles say decisions to kill, convict or deny care or liberty should stay ultimately human.",
+    "why_it_matters": "If your business relies on AI vendors, these voluntary principles are not binding, so ask suppliers how they handle human oversight.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+    "source_name": "The Guardian",
+    "also_reported_by": [
+      "BBC Technology"
+    ],
+    "slug": "2026-12-05-king-charles-unveils-10-voluntary-principles-for-ai-safety",
+    "edition_published": "2026-12-05T02:20:00+10:30"
+  },
+  {
+    "headline": "Anthropic set to join Nasdaq-100 on 21 December",
+    "summary": "Anthropic, maker of the Claude AI models, will join the Nasdaq-100 Index before the market opens on Monday, 21 December, Nasdaq said. The company's November listing was the largest IPO on record, raising US$93.5 billion. Under the index's Fast Entry rules, eligible newly listed firms can join after as few as 15 trading days. Shares rose 8% on Thursday to close at US$121.04, above their US$111.50 opening price on debut.",
+    "why_it_matters": "If you hold a US index fund or ETF that tracks the Nasdaq-100, expect Anthropic to be added to it from 21 December.",
+    "category": "Industry",
+    "source_url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-05-anthropic-set-to-join-nasdaq-100-on-21-december",
+    "edition_published": "2026-12-05T02:20:00+10:30"
+  }
+]
