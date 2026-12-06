@@ -1,0 +1,102 @@
+[
+  {
+    "headline": "OpenAI and Anthropic flag encryption weaknesses, say no immediate threat",
+    "summary": "OpenAI and Anthropic say researchers at both firms found weaknesses in some internet encryption while testing unreleased models. The companies say the flaws sit in the underlying mathematics and have always existed. Both firms are moving their own systems to post-quantum encryption, designed to resist future quantum computers, by the first half of 2027. They have restricted access to the findings and won't publish their methods.",
+    "why_it_matters": "If you keep customer data in cloud software, ask your providers how and when they'll move to post-quantum encryption. The two AI firms are targeting the first half of 2027 for their own systems.",
+    "category": "Safety & policy",
+    "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "The Verge",
+      "Engadget",
+      "The Guardian",
+      "BBC Technology",
+      "CNBC Technology",
+      "The Decoder",
+      "InnovationAus"
+    ],
+    "slug": "2026-12-07-openai-and-anthropic-flag-encryption-weaknesses-say-no-immed",
+    "edition_published": "2026-12-07T01:20:00+10:30"
+  },
+  {
+    "headline": "Etsy's AI clause sends sellers packing before Christmas",
+    "summary": "Etsy's updated terms give the marketplace and third-party partners a licence to use seller content to develop and train AI, and some sellers are closing their shops. German webcomic War and Peas calls the move a \"stab in the back\" for the creative community. Etsy says the technology will help promote items, build seller tools and detect fraud, and that it won't use content to train AI designed to replace creativity or make copycats. The terms take effect on 16 December, and Etsy has 5.8 million sellers worldwide.",
+    "why_it_matters": "If you sell on Etsy, read the new terms before 16 December, when they take effect. They let Etsy use your listing content to train AI, and reports don't say whether sellers can opt out.",
+    "category": "Business",
+    "source_url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-07-etsy-s-ai-clause-sends-sellers-packing-before-christmas",
+    "edition_published": "2026-12-07T01:20:00+10:30"
+  },
+  {
+    "headline": "Tidal to strip wholly AI-generated songs from catalogue",
+    "summary": "Starting 9 December, streaming service Tidal will remove an estimated 29 million songs it deems likely 100 per cent AI-generated. Head Robert Andersen tells WIRED the clean-up will take a couple of weeks. Detection partner Ircam Amplify claims a false-positive rate below 0.02 per cent, and artists can appeal. In the three months before the change, about 43 per cent of submitted tracks were flagged as wholly AI-generated.",
+    "why_it_matters": "If your business streams music through Tidal, expect a smaller catalogue from 9 December. Check your playlists before the change, as songs may disappear.",
+    "category": "Industry",
+    "source_url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+    "source_name": "Wired",
+    "also_reported_by": [],
+    "slug": "2026-12-07-tidal-to-strip-wholly-ai-generated-songs-from-catalogue",
+    "edition_published": "2026-12-07T01:20:00+10:30"
+  },
+  {
+    "headline": "Pano AI smoke cameras begin WA bushfire trial",
+    "summary": "Four AI smoke cameras from US firm Pano AI are now installed near Manjimup, Kirup, Collie and Nannup in Western Australia's south west. Mounted 40 metres up, they scan every minute or two and send SMS alerts to officers. Each alert is checked by a person, and the department says sites can see up to 16 kilometres, depending on visibility. The 12-month trial, run by the Department of Biodiversity and Attractions, will not replace aircraft or staffed fire towers.",
+    "why_it_matters": "If your business is in bushfire-prone country, detection is being layered, not swapped: AI cameras add to aircraft and towers. Keep your own emergency plan up to date.",
+    "category": "Applications",
+    "source_url": "https://www.abc.net.au/news/2026-12-06/artificial-intelligence-cameras-bushfire-smoke-western-australia/107458174",
+    "source_name": "ABC News",
+    "also_reported_by": [],
+    "slug": "2026-12-07-pano-ai-smoke-cameras-begin-wa-bushfire-trial",
+    "edition_published": "2026-12-07T01:20:00+10:30"
+  },
+  {
+    "headline": "MI6 chief warns AI could bring catastrophic risks",
+    "summary": "Britain's MI6 chief, Blaise Metreweli, warned of \"potentially catastrophic risks\" from AI in a speech at the Doha Forum on 5 December. She said rogue actors could use AI to build chemical, biological or autonomous weapons, or to attack critical infrastructure. She said developers should keep humans involved in all key decisions. Metreweli added that only a collective global effort can limit the risks.",
+    "why_it_matters": "If your business takes online payments or stores customer data, expect more AI-enabled cyber threats. Now is a sensible time to review your security and who signs off on AI-driven decisions.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+    "source_name": "The Guardian",
+    "also_reported_by": [
+      "ABC News"
+    ],
+    "slug": "2026-12-07-mi6-chief-warns-ai-could-bring-catastrophic-risks",
+    "edition_published": "2026-12-07T01:20:00+10:30"
+  },
+  {
+    "headline": "OpenAI opens redesigned ChatGPT app to Plus subscribers",
+    "summary": "OpenAI is rolling out a redesigned ChatGPT app to Pro and Plus subscribers, according to Engadget, but has not said when free users will get it. Pro plans start at US$100 a month and Plus costs US$20 a month. To switch it on, open Settings from the top-left button and turn on the \"New ChatGPT design\" toggle. The redesign centres on Dots, OpenAI's personal AI agent tools, which now get their own tab. Engadget doesn't say whether Australia is included.",
+    "why_it_matters": "If your team uses ChatGPT on phones, the new layout is only on paid Plus or Pro plans for now. Check which plan staff use before they go looking for it.",
+    "category": "New models",
+    "source_url": "https://www.engadget.com/2335533/how-to-access-redesigned-chatgpt-app/",
+    "source_name": "Engadget",
+    "also_reported_by": [],
+    "slug": "2026-12-07-openai-opens-redesigned-chatgpt-app-to-plus-subscribers",
+    "edition_published": "2026-12-07T01:20:00+10:30"
+  },
+  {
+    "headline": "Nvidia's Huang repeatedly tells lawmakers he does not recall",
+    "summary": "Nvidia CEO Jensen Huang told two US House committees he could not recall key details about Megaspeed, a Singapore-based customer. The 253-page transcript of his closed-door testimony, released on Friday, shows him saying \"I do not recall\" nearly 140 times. He could not recall whether he knew of lawmakers' October concerns that Megaspeed was \"skirting\" US rules on chip exports. Huang says Nvidia has complied with those rules and that an internal investigation found no evidence Megaspeed diverted chips.",
+    "why_it_matters": "If your business buys AI services from US suppliers, US export rules can affect what they sell and where. Congressional scrutiny of Nvidia's China dealings is continuing, so watch for changes.",
+    "category": "Safety & policy",
+    "source_url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [
+      "TechCrunch"
+    ],
+    "slug": "2026-12-07-nvidia-s-huang-repeatedly-tells-lawmakers-he-does-not-recall",
+    "edition_published": "2026-12-07T01:20:00+10:30"
+  },
+  {
+    "headline": "Tuning Perplexity with a profile, memory and specific prompts",
+    "summary": "Engadget has published a guide to getting better answers from Perplexity, an AI tool whose main strength is researched replies with attached sources. It suggests filling in your profile with your background and preferred format, then choosing whether Memory can draw on past conversations. Specific prompts work best, such as naming a format like a table and asking Perplexity to ask clarifying questions first. Deep Research, available on paid plans, can also draw on connected apps such as Google Drive, Slack and Notion.",
+    "why_it_matters": "If your team uses Perplexity for research, open the cited links before relying on them. A narrow study found Perplexity had the highest hallucination score, meaning invented or wrong content, among three tools tested.",
+    "category": "Applications",
+    "source_url": "https://www.engadget.com/2331643/how-get-better-answers-perplexity/",
+    "source_name": "Engadget",
+    "also_reported_by": [],
+    "slug": "2026-12-07-tuning-perplexity-with-a-profile-memory-and-specific-prompts",
+    "edition_published": "2026-12-07T01:20:00+10:30"
+  }
+]
