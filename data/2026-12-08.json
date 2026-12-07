@@ -1,0 +1,96 @@
+[
+  {
+    "headline": "Meta removes 1.5 million under-16 accounts in Australia",
+    "summary": "Meta says it has removed access to more than 1.5 million under-16 accounts in Australia since the social media ban began. The count covers accounts, not people, as one person may hold several. That is up from more than 750,000 in Meta's August update, which covered removals to 30 June. Antigone Davis, Meta's global head of safety, says the work is ongoing.",
+    "why_it_matters": "If your marketing targets under-16s on Facebook or Instagram, check your audiences, because Meta is removing those accounts. Expect platform age checks to keep tightening.",
+    "category": "Safety & policy",
+    "source_url": "https://www.itnews.com.au/news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-630916?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+    "source_name": "iTnews",
+    "also_reported_by": [
+      "Meta Newsroom"
+    ],
+    "slug": "2026-12-08-meta-removes-1-5-million-under-16-accounts-in-australia",
+    "edition_published": "2026-12-08T01:20:00+10:30"
+  },
+  {
+    "headline": "US NSA weighs limits on AI encryption research",
+    "summary": "The US National Security Agency is reportedly weighing restrictions on AI-assisted cryptography research, according to people familiar with the matter. Possible rules include security clearances for AI industry staff doing sensitive encryption work, and advance review of major findings, per Reuters. Anthropic, OpenAI and Google reportedly told the NSA and the Center for AI Standards and Innovation about rapid progress in mathematical methods that could help break encryption. The companies reportedly haven't broken encryption, and OpenAI and Anthropic say the weaknesses don't affect new quantum-resistant standards.",
+    "why_it_matters": "These are US deliberations, with nothing yet announced for Australia. If your business relies on encryption, ask your software vendors about their quantum-resistant upgrade plans.",
+    "category": "Safety & policy",
+    "source_url": "https://www.innovationaus.com/us-nsa-weighs-restrictions-on-ai-powered-cryptography-work/",
+    "source_name": "InnovationAus",
+    "also_reported_by": [
+      "The Decoder"
+    ],
+    "slug": "2026-12-08-us-nsa-weighs-limits-on-ai-encryption-research",
+    "edition_published": "2026-12-08T01:20:00+10:30"
+  },
+  {
+    "headline": "Anything shuts its AI app builder, pointing users to Replit",
+    "summary": "San Francisco vibe-coding startup Anything is shutting down its AI app builder, just over a year after raising funds at a $100 million valuation. Users were notified by email over the weekend: the app editor is disabled on 11 December, and hosting ends on 4 January 2027, taking live apps offline. Anything recommends moving to rival Replit, or exporting code, databases and assets in a single ZIP file by 4 March. The company has not said why it is closing, and its co-founders and investors did not respond to requests for comment.",
+    "why_it_matters": "If you built an app on Anything, move it before hosting ends on 4 January 2027. Export your code, databases and assets by 4 March, when remaining data is deleted, and transfer your domains.",
+    "category": "Industry",
+    "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [],
+    "slug": "2026-12-08-anything-shuts-its-ai-app-builder-pointing-users-to-replit",
+    "edition_published": "2026-12-08T01:20:00+10:30"
+  },
+  {
+    "headline": "Fortescue gets environmental nod for Pilbara data centre",
+    "summary": "Fortescue has secured environmental approval to build its first data centre near its Solomon Hub in WA's Pilbara. The Environmental Protection Authority signed off the amendment in late November without a formal inquiry, given the project's closed-loop design. The regulator says the amendment needs no extra water beyond the existing approval, but Yindjibarndi traditional owners say groundwater use for the mines has left a sacred freshwater pool dry. Fortescue says no final investment decision has been made, and it did not answer questions on the data centre's scale or energy needs.",
+    "why_it_matters": "If you're planning around new local AI infrastructure, treat this as early-stage: Fortescue hasn't committed to building, and its water approvals are contested.",
+    "category": "Industry",
+    "source_url": "https://www.abc.net.au/news/2026-12-07/fortescue-environmental-approval-for-solomon-data-centre/107471022",
+    "source_name": "ABC News",
+    "also_reported_by": [],
+    "slug": "2026-12-08-fortescue-gets-environmental-nod-for-pilbara-data-centre",
+    "edition_published": "2026-12-08T01:20:00+10:30"
+  },
+  {
+    "headline": "Pangram's CEO concedes its AI detector can be wrong",
+    "summary": "Pangram CEO Max Spero says people should not treat the company's AI detector as infallible. He puts its false-positive rate on fully human writing at one in 10,000. Mixed text, blending human and AI sentences, remains its weakest area, and in Pangram's own tests only 65.17% of mixed texts were labelled as mixed. The remarks followed programmer Eric S. Raymond calling the tool useless, after LessWrong rejected his post over a Pangram flag.",
+    "why_it_matters": "If you use an AI detector to check staff or customer writing, treat a high score as a reason to ask questions, not as proof. Mixed human-and-AI drafts are where it's least reliable.",
+    "category": "Safety & policy",
+    "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "The Decoder"
+    ],
+    "slug": "2026-12-08-pangram-s-ceo-concedes-its-ai-detector-can-be-wrong",
+    "edition_published": "2026-12-08T01:20:00+10:30"
+  },
+  {
+    "headline": "Cohere updates open transcription model and adds Nano",
+    "summary": "Canadian AI company Cohere has launched Transcribe 2, a speech-to-text model with fewer word errors than its predecessor. It also released Nano, a 450-million-parameter version (a measure of model size) that can run on consumer devices. Cohere claims Transcribe 2 tops open models on Hugging Face's OpenASR leaderboard and beats closed rival ElevenLabs Scribe v3. The update adds word-level timestamps, automatic language detection and a clean mode for dictation apps. Pricing and Australian availability were not stated.",
+    "why_it_matters": "If your apps transcribe voice notes or meetings, open models give your developers more control over costs and how audio data is handled.",
+    "category": "New models",
+    "source_url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [],
+    "slug": "2026-12-08-cohere-updates-open-transcription-model-and-adds-nano",
+    "edition_published": "2026-12-08T01:20:00+10:30"
+  },
+  {
+    "headline": "Indie studio House House faces backlash over AI use",
+    "summary": "Australian indie studio House House admitted in November it used generative AI on Big Walk, released in August. The studio says chatbots helped with tough coding problems, with \"well under 0.1%\" of the code attributable to AI. Players have responded with widespread criticism and negative storefront reviews. Macquarie University lecturer Cameron Edmond argues in The Conversation that indie fans judge small studios more strictly.",
+    "why_it_matters": "If you use AI in your products or marketing, decide how you'll disclose it before launch. Late disclosure added to the backlash here, and small brands with loyal customers can't afford that.",
+    "category": "Gaming & entertainment",
+    "source_url": "https://theconversation.com/is-ai-in-gaming-ok-only-if-your-studio-is-large-enough-to-get-away-with-it-296832",
+    "source_name": "The Conversation",
+    "also_reported_by": [],
+    "slug": "2026-12-08-indie-studio-house-house-faces-backlash-over-ai-use",
+    "edition_published": "2026-12-08T01:20:00+10:30"
+  },
+  {
+    "headline": "Apple may bundle AI agents into App Store apps",
+    "summary": "Bloomberg's Mark Gurman reports that Apple may bundle an app with its own AI agent for Siri to tap into. That would go beyond the separate App Store section for third-party Siri extensions that had been speculated about. Gurman calls this a \"legacy approach to software\" and says the HomeView runs a mashup of iOS, tvOS and CarPlay rather than being built around AI agents. This is a Bloomberg report relayed by The Verge, not an Apple announcement.",
+    "why_it_matters": "If you sell a service through the App Store, an AI agent listing could become a new way for customers to find you. Nothing is confirmed, so hold off on spending for now.",
+    "category": "Industry",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "source_name": "The Verge",
+    "also_reported_by": [],
+    "slug": "2026-12-08-apple-may-bundle-ai-agents-into-app-store-apps",
+    "edition_published": "2026-12-08T01:20:00+10:30"
+  }
+]
