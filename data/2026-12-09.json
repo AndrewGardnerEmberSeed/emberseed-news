@@ -1,0 +1,101 @@
+[
+  {
+    "headline": "Zurich Australia cuts call times with AI copilot",
+    "summary": "Zurich Financial Services Australia has deployed an AI copilot in its Genesys contact centre, starting with a single team. That team cut average call handling time by 19 percent, according to contact centre technologies lead Mark Sinclair. Sinclair told the Genesys Xperience APAC summit in Sydney that agents get a consistent post-call summary, which they must check under a human-in-the-loop policy. He also said the firm uses Genesys Cloud Monitoring to troubleshoot quality issues.",
+    "why_it_matters": "If your team handles phone enquiries, start with one team and measure handling time before scaling up. Check any AI-written call notes before they go on file.",
+    "category": "Business",
+    "source_url": "https://www.itnews.com.au/news/zurich-financial-services-australia-cuts-call-handling-time-with-ai-copilot-630542?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+    "source_name": "iTnews",
+    "also_reported_by": [],
+    "slug": "2026-12-09-zurich-australia-cuts-call-times-with-ai-copilot",
+    "edition_published": "2026-12-09T01:20:00+10:30"
+  },
+  {
+    "headline": "Twelve Australian AI startups join big bank accelerator",
+    "summary": "Twelve Australian AI companies have been selected for an eight-week accelerator starting in February 2027. The federally funded Buy Australian AI Partnership Program will connect them with financial institutions including ANZ, Commonwealth Bank, Westpac and National Australia Bank. Among the group are ASX-listed SCX.ai and Aigentsphere, an AI governance startup co-founded by former Optus boss Kelly Bayer Rosmarin. The government says more than 400 startups have taken part in the program's digital track since August.",
+    "why_it_matters": "If you're buying AI tools, it's worth checking Australian options alongside overseas ones. At least one of these startups targets scam activity and suspicious payments, which matters if you take payments.",
+    "category": "Industry",
+    "source_url": "https://www.innovationaus.com/banks-open-the-door-to-12-homegrown-ai-startups/",
+    "source_name": "InnovationAus",
+    "also_reported_by": [
+      "National AI Centre"
+    ],
+    "slug": "2026-12-09-twelve-australian-ai-startups-join-big-bank-accelerator",
+    "edition_published": "2026-12-09T01:20:00+10:30"
+  },
+  {
+    "headline": "Microsoft urges US Congress to pass AI safety laws",
+    "summary": "Microsoft has asked the US Congress to pass sweeping AI safety laws in the first half of 2027. In a blog post on 8 December, president Brad Smith said AI is \"slipping beyond our control\" and called for bolder action. Microsoft's five proposals include legal limits on the most dangerous AI, government testing, and power for governments to halt a model's release. CNBC reports the Trump administration has resisted stricter rules, arguing a slowdown would help China.",
+    "why_it_matters": "Nothing changes for you yet, as these are proposals for US law. The US NSA also urged businesses last week to upgrade digital systems, but it's unclear how that applies in Australia, so ask your IT provider.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+    "source_name": "The Guardian",
+    "also_reported_by": [
+      "CNBC Technology",
+      "Official Microsoft Blog"
+    ],
+    "slug": "2026-12-09-microsoft-urges-us-congress-to-pass-ai-safety-laws",
+    "edition_published": "2026-12-09T01:20:00+10:30"
+  },
+  {
+    "headline": "WhatsApp adds optional Scam Alert to flag suspicious strangers",
+    "summary": "Meta is rolling out Scam Alert, an optional WhatsApp feature that warns you about messages from unknown senders that might be scams. It pauses the chat, shows where the sender is messaging from and any groups you share, then lets you block and report or keep chatting. Meta says the feature runs on your phone, and end-to-end encryption means not even WhatsApp can read your messages. It starts in English-speaking countries, and the announcement does not name Australia.",
+    "why_it_matters": "If you or your team use WhatsApp, turn on Scam Alert under Settings, then Account. It's optional, so nothing happens until someone switches it on.",
+    "category": "Safety & policy",
+    "source_url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+    "source_name": "Meta Newsroom",
+    "also_reported_by": [],
+    "slug": "2026-12-09-whatsapp-adds-optional-scam-alert-to-flag-suspicious-strange",
+    "edition_published": "2026-12-09T01:20:00+10:30"
+  },
+  {
+    "headline": "US employers cite AI for more layoffs in November",
+    "summary": "US employers attributed 20,992 planned job cuts to AI in November, up from 1,265 in October. Challenger, Gray & Christmas says AI made up 28 percent of the 75,321 cuts planned that month. Economic conditions were still the top reason, at 33 percent of planned cuts. A late 2025 Resume.org survey of 1,000 HR leaders found 59 percent had exaggerated AI's role in layoffs.",
+    "why_it_matters": "If you're considering AI-driven staff cuts, you'll need clear evidence of savings. Some companies already struggle to measure the return on generative AI, especially in knowledge work.",
+    "category": "Business",
+    "source_url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2026-12-09-us-employers-cite-ai-for-more-layoffs-in-november",
+    "edition_published": "2026-12-09T01:20:00+10:30"
+  },
+  {
+    "headline": "New York Times sues SpaceX over Grok copyright",
+    "summary": "The New York Times has sued SpaceX's AI unit, seeking billions in damages over its Grok chatbot. The lawsuit, filed on Monday (7 December) in San Francisco federal court, alleges Grok was trained and run on millions of Times articles without permission. It says Grok reproduces Times content verbatim and is promoted as a news source, diverting web traffic and reducing subscription demand. SpaceX Super Intelligence (SpaceXSI) has been approached for comment, according to The Guardian.",
+    "why_it_matters": "If you publish articles or content online, AI tools may reuse your work without payment. These are unproven allegations in a US court, so don't read them as a ruling on Australian rules.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "The Guardian"
+    ],
+    "slug": "2026-12-09-new-york-times-sues-spacex-over-grok-copyright",
+    "edition_published": "2026-12-09T01:20:00+10:30"
+  },
+  {
+    "headline": "Nvidia, Microsoft and OpenAI back shared standards for AI agents",
+    "summary": "Nvidia, Microsoft, OpenAI and productivity app Notion are forming a group to let AI agents share skills and instructions. Announced on 7 December, the group commits to adopting existing interoperability standards and creating new ones where needed. It acknowledges existing efforts such as Anthropic's Model Context Protocol, saying they are only a start. The letter invites other firms to join, and says private items such as conversation histories may stay within each platform.",
+    "why_it_matters": "If you use several AI tools, shared standards could cut the time spent re-teaching each one. Ask your software vendors whether they support these standards before you sign up.",
+    "category": "Industry",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "iTnews"
+    ],
+    "slug": "2026-12-09-nvidia-microsoft-and-openai-back-shared-standards-for-ai-age",
+    "edition_published": "2026-12-09T01:20:00+10:30"
+  },
+  {
+    "headline": "Suno proposes labels for human input in AI music",
+    "summary": "Suno, the AI music creation platform, plans a label showing how much human involvement went into a track. Under the proposal, a track made from multiple prompts counts as having human input, even if the AI generated all of it. CEO Mikey Shulman says Suno backs YouTube's decision to demonetise fully AI-generated tracks. The Decoder reports that Suno has not explained how it measures human contribution.",
+    "why_it_matters": "If your business publishes AI-assisted music or audio, platforms may ask how much human work went into it. Keep records of your creative steps, as streaming services are tightening their rules.",
+    "category": "Gaming & entertainment",
+    "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "The Decoder"
+    ],
+    "slug": "2026-12-09-suno-proposes-labels-for-human-input-in-ai-music",
+    "edition_published": "2026-12-09T01:20:00+10:30"
+  }
+]
