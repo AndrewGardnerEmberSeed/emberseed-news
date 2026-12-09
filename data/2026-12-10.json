@@ -1,0 +1,118 @@
+[
+  {
+    "headline": "Canva's Cora agent designs across the whole platform",
+    "summary": "Canva has launched Cora, an AI agent that builds posters, websites, presentations and spreadsheets. It replaces the assistant Canva introduced in April, which it paused over cost and server load concerns. Canva says Cora is more than 90% cheaper for it to run than that earlier tool. Canva is rolling Cora out to free and paid plan users from this week. Australian timing is not yet announced.",
+    "why_it_matters": "If your team uses Canva, Cora is rolling out to free and paid plans this week, though Australian availability is not yet announced. Test it on a real job first, and check that its designs match your brand.",
+    "category": "New models",
+    "source_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "The Verge",
+      "SmartCompany"
+    ],
+    "slug": "2026-12-10-canva-s-cora-agent-designs-across-the-whole-platform",
+    "edition_published": "2026-12-10T01:20:00+10:30"
+  },
+  {
+    "headline": "Google rolls out Gemini work agent and team Minis",
+    "summary": "Google is rolling out its Gemini agent globally in phases, to handle work tasks across Google Workspace and apps such as Slack. The launch also adds \"Minis\", specialised agents that teams can tag in Google Chat. Team Minis are in preview, while personal Minis and multi-user collaboration are due in the coming weeks, according to Google. CNBC reports businesses can pay by monthly subscription or usage, and individual Minis won't count as extra paid seats.",
+    "why_it_matters": "If your team uses Google Workspace, try a team Mini on one repetitive job, such as meeting action items. Australian availability is not yet announced.",
+    "category": "Business",
+    "source_url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "CNBC Technology"
+    ],
+    "slug": "2026-12-10-google-rolls-out-gemini-work-agent-and-team-minis",
+    "edition_published": "2026-12-10T01:20:00+10:30"
+  },
+  {
+    "headline": "Spotify cuts about 400 jobs as it reshapes operations",
+    "summary": "Spotify is cutting about 5% of its workforce, around 400 employees, in a restructuring announced on 9 December. Co-CEOs Alex Norström and Gustav Söderström also proposed changes that may affect about 250 roles in 2027, pending workers council consultation in some countries. The company is closing its Netherlands office and reducing its engineering footprint in Germany. The co-CEOs say the industry faces its biggest shift since piracy and the move to mobile.",
+    "why_it_matters": "If a supplier you rely on is restructuring, ask who your account contact will be and what service levels are guaranteed, in writing.",
+    "category": "Business",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
+    "source_name": "The Guardian",
+    "also_reported_by": [
+      "CNBC Technology"
+    ],
+    "slug": "2026-12-10-spotify-cuts-about-400-jobs-as-it-reshapes-operations",
+    "edition_published": "2026-12-10T01:20:00+10:30"
+  },
+  {
+    "headline": "Google's Nano Banana 3 adds layers and transparent backgrounds",
+    "summary": "Google released Nano Banana 3, its newest image model, on 8 December. Google says it can split a picture into layers and produce transparent backgrounds, useful for stickers and logos. Users can tap, sketch or prompt to change one object while leaving the rest untouched. It is available in the Gemini app, Google Search and Gemini Notebook, with Pro and Ultra subscribers getting it in Docs and Slides.",
+    "why_it_matters": "If you make product photos or social graphics, you can now tweak one element without redoing the whole image. Google hasn't announced Australian availability for the model.",
+    "category": "New models",
+    "source_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "Ars Technica",
+      "Engadget",
+      "The Decoder",
+      "Google Keyword",
+      "Google DeepMind blog",
+      "Wired"
+    ],
+    "slug": "2026-12-10-google-s-nano-banana-3-adds-layers-and-transparent-backgroun",
+    "edition_published": "2026-12-10T01:20:00+10:30"
+  },
+  {
+    "headline": "TikTok fined A$364,000 under Australia's under-16 social media ban",
+    "summary": "Australia's online safety regulator, eSafety, has fined TikTok A$364,000, the first penalty under the under-16 social media ban. eSafety says TikTok failed to hand over documents demanded in an investigation into whether it is keeping children off the platform. The regulator is also investigating Facebook, Instagram, Snapchat and YouTube. A TikTok spokesperson says the company takes its obligations extremely seriously and continues to work with eSafety.",
+    "why_it_matters": "If you advertise on TikTok or Instagram, expect platforms to tighten age checks, and treat any regulator document request as urgent.",
+    "category": "Safety & policy",
+    "source_url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+    "source_name": "BBC Technology",
+    "also_reported_by": [
+      "InnovationAus"
+    ],
+    "slug": "2026-12-10-tiktok-fined-a-364-000-under-australia-s-under-16-social-med",
+    "edition_published": "2026-12-10T01:20:00+10:30"
+  },
+  {
+    "headline": "Anthropic blocks Claude from researching encryption-breaking attacks",
+    "summary": "Anthropic has banned users from using Claude to research ways to break widely used encryption, after reporting weaknesses in existing cryptography. The rule covers Claude Opus 5.5, Fable 5.2 and Mythos 5.2 for all users, including verified security professionals in Anthropic's Cyber Verification Program. Anthropic warns that some harmless maths research overlapping with cryptography may also be blocked. Adding encryption to an app and finding bugs in cryptography code are not meant to be blocked.",
+    "why_it_matters": "If your team uses Claude for security work, research into new ways to break widely used cryptography is now blocked, so review your tools. Adding encryption to your apps and finding bugs in cryptography code aren't meant to be blocked.",
+    "category": "Safety & policy",
+    "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "The Verge",
+      "The Guardian",
+      "BBC Technology",
+      "CNBC Technology",
+      "The Decoder",
+      "InnovationAus"
+    ],
+    "slug": "2026-12-10-anthropic-blocks-claude-from-researching-encryption-breaking",
+    "edition_published": "2026-12-10T01:20:00+10:30"
+  },
+  {
+    "headline": "Nothing launches Ear (note) earbuds that record meetings",
+    "summary": "Nothing has launched the Ear (note), a US$199 pair of true wireless earbuds whose charging case doubles as a meeting recorder. Nothing says the case's Super Mic picks up in-person conversations up to five metres away, and its companion Essential app transcribes recordings and generates summaries and follow-up tasks. Free accounts get 300 transcription minutes a month, with paid plans at US$69.99 or US$149.99 a year.",
+    "why_it_matters": "If your team holds lots of meetings, agree on a consent rule before anyone records. Nothing leaves consent to users, and Australian availability and pricing are not yet announced.",
+    "category": "New models",
+    "source_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "Engadget",
+      "The Verge"
+    ],
+    "slug": "2026-12-10-nothing-launches-ear-note-earbuds-that-record-meetings",
+    "edition_published": "2026-12-10T01:20:00+10:30"
+  },
+  {
+    "headline": "Roblox brings AI game-builder Build to the US",
+    "summary": "Roblox has launched Build, its AI game-making tool, in the United States. The mobile feature turns text prompts into basic games, so players can build without coding. According to Roblox, more than 1.3 million players have used Build to create over 300,000 games. The Verge reports that players aged 9 or older with verified ages are eligible, and a global rollout is planned for 2027. Build is not yet announced for Australia.",
+    "why_it_matters": "If you make games or interactive content, expect more competition from people prototyping with a text prompt. Build isn't yet announced for Australia, so there's no local timeline to plan around.",
+    "category": "Gaming & entertainment",
+    "source_url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "The Verge"
+    ],
+    "slug": "2026-12-10-roblox-brings-ai-game-builder-build-to-the-us",
+    "edition_published": "2026-12-10T01:20:00+10:30"
+  }
+]
