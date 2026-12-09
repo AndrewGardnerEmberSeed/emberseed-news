@@ -596,7 +596,7 @@ FOOT = """</main>
 
 LABEL = ('<p class="note"><strong style="color:#1A1F2D">Summarised by AI, read by Andrew.</strong> '
          'Each night AI picks the most interesting AI stories and summarises them from the original '
-         'reporting. I read every edition and correct anything that\'s wrong, and every story links '
+         'reporting. I read every edition, and every story links '
          'to its source. <a href="{main}/how-i-use-ai">How I use AI</a></p>')
 
 
