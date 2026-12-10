@@ -1,0 +1,105 @@
+[
+  {
+    "headline": "Bengio urges governments to force AI safety checks",
+    "summary": "AI pioneer Yoshua Bengio says governments must force AI companies to act after a run of cyber attacks. Woolworths, National Australia Bank and Australia Post have all been hit, and CyberSecurity Hunter recorded 17 disclosed incidents in Australia in the first nine days of December, according to The Conversation. Bengio wants AI firms to show independent experts their models won't cause massive harm before continuing. Communications Minister Anika Wells warned that criminals using AI can move faster, and InnovationAus reports the government and experts believe AI is fuelling the hacks.",
+    "why_it_matters": "If you hold customer or supplier details, check who can access them, switch on multi-factor authentication and delete records you no longer need.",
+    "category": "Safety & policy",
+    "source_url": "https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322",
+    "source_name": "ABC News",
+    "also_reported_by": [
+      "InnovationAus",
+      "The Conversation"
+    ],
+    "slug": "2026-12-11-bengio-urges-governments-to-force-ai-safety-checks",
+    "edition_published": "2026-12-11T01:20:00+10:30"
+  },
+  {
+    "headline": "OpenAI adds violence warnings and account pauses to ChatGPT",
+    "summary": "OpenAI says ChatGPT now sends in-chat warnings, ends conversations and pauses accounts when users show persistent interest in violence. Announced on Wednesday 9 December, the tools were developed with Moonshot, a company that builds technology to identify and disrupt abuse and violence. OpenAI claims that in testing, accounts with the protections sent 43% fewer messages flagged as posing a potential risk of harm to others. The announcement came a day after court filings in lawsuits over the Tumbler Ridge mass shooting in Canada, where families allege OpenAI failed to refer the shooter's account to law enforcement. OpenAI has moved to dismiss those lawsuits.",
+    "why_it_matters": "If your team uses ChatGPT, some conversations may now be paused or ended automatically. The announcement doesn't say whether business accounts are covered, so check with your provider.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "CNBC Technology",
+      "OpenAI News"
+    ],
+    "slug": "2026-12-11-openai-adds-violence-warnings-and-account-pauses-to-chatgpt",
+    "edition_published": "2026-12-11T01:20:00+10:30"
+  },
+  {
+    "headline": "Nvidia warns of possible fines over US chip export rules",
+    "summary": "Nvidia has told investors it could face significant fines over US export controls, which it calls reasonably possible. The delayed quarterly filing says the SEC, the Justice and Commerce Departments and several state authorities are investigating the company, including issues involving CEO Jensen Huang's conduct. Federal prosecutors served a grand jury subpoena in December 2025 over Megaspeed, a Singapore firm accused of diverting Nvidia chips to China. Nvidia declined to estimate possible losses, citing the early stage of the matter.",
+    "why_it_matters": "If your AI suppliers rely on Nvidia chips, ask whether possible regional sales limits could affect your service or pricing.",
+    "category": "Safety & policy",
+    "source_url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+    "source_name": "Wired",
+    "also_reported_by": [
+      "BBC Technology",
+      "CNBC Technology",
+      "ABC News",
+      "TechCrunch"
+    ],
+    "slug": "2026-12-11-nvidia-warns-of-possible-fines-over-us-chip-export-rules",
+    "edition_published": "2026-12-11T01:20:00+10:30"
+  },
+  {
+    "headline": "Google's stylish smart glasses challenge Meta's Ray-Bans",
+    "summary": "Google's first Android XR smart glasses, made with Warby Parker and Gentle Monster, are debuting. Reviewer Victoria Song found Gemini a better assistant than Meta AI, but live translation was mixed. At launch, you can link only one pair of glasses to a phone at a time. Video calls work only through Google Meet, and iPhone users can't set timers or alarms yet.",
+    "why_it_matters": "If your team is weighing smart glasses, check your phone type first, since iPhone users miss timers and alarms at launch. Pricing and availability for Australia are not yet announced.",
+    "category": "New models",
+    "source_url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "Fast Company"
+    ],
+    "slug": "2026-12-11-google-s-stylish-smart-glasses-challenge-meta-s-ray-bans",
+    "edition_published": "2026-12-11T01:20:00+10:30"
+  },
+  {
+    "headline": "Amazon's Bee Eclipse takes notes but often mixes up voices",
+    "summary": "Amazon's Bee Eclipse is a card-shaped AI note-taker that clips onto your phone and transcribes nearby talk. Engadget's reviewer rates it 7.2 out of 10 and puts its price at US$100, US$25 above the Frontier wristband. Engadget says it often mixed up who was speaking and misheard business names. TechCrunch's writer wore it for four days and says it also transcribed other people's conversations.",
+    "why_it_matters": "If your team takes calls or meetings, a device like this can capture people who never agreed to it. Ask for consent first. Pricing and availability for Australia are not yet announced.",
+    "category": "Applications",
+    "source_url": "https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve/",
+    "source_name": "Engadget",
+    "also_reported_by": [
+      "TechCrunch"
+    ],
+    "slug": "2026-12-11-amazon-s-bee-eclipse-takes-notes-but-often-mixes-up-voices",
+    "edition_published": "2026-12-11T01:20:00+10:30"
+  },
+  {
+    "headline": "Bendigo Kangan Institute retrains staff to redesign their jobs",
+    "summary": "Victorian TAFE provider Bendigo Kangan Institute has trained about one-fifth of its 1500 staff to build AI agents, tools that carry out tasks for their users. Chief AI officer Dilan Perera says the aim is to change how work gets done, not to cut jobs. One employee's agent pulled information from 11 sites into one set of reports, sharply reducing the time needed. Perera says 95 per cent of staff holding premium Copilot licences are regular AI users.",
+    "why_it_matters": "If your team already has Microsoft Copilot, ask staff which repetitive reports take the most time. BKI's ideas came from its own employees, and tools meant for wider use still need a safety check.",
+    "category": "Business",
+    "source_url": "https://www.itnews.com.au/news/bendigo-kangan-institute-trains-staff-to-reinvent-their-jobs-with-ai-630934?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+    "source_name": "iTnews",
+    "also_reported_by": [],
+    "slug": "2026-12-11-bendigo-kangan-institute-retrains-staff-to-redesign-their-jo",
+    "edition_published": "2026-12-11T01:20:00+10:30"
+  },
+  {
+    "headline": "Pew finds Americans sour on AI as scepticism deepens",
+    "summary": "Pew Research Center's new survey of more than 5,000 American adults found views of AI grew more negative than in 2024 in every area it asked about. Negative sentiment about AI's environmental impact rose from 25% to 52%, and concern about its effect on education rose from 34% to 51%. More than half of respondents expect AI to do serious damage to the entertainment industry within 20 years, and the youngest adults drove much of the shift.",
+    "why_it_matters": "If you use AI in marketing or customer contact, some customers may be sceptical. Be clear about where and how you use it.",
+    "category": "Trends",
+    "source_url": "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/",
+    "source_name": "Engadget",
+    "also_reported_by": [],
+    "slug": "2026-12-11-pew-finds-americans-sour-on-ai-as-scepticism-deepens",
+    "edition_published": "2026-12-11T01:20:00+10:30"
+  },
+  {
+    "headline": "ChatGPT flags stroke during unrelated tech support chat",
+    "summary": "ChatGPT urged a 60-year-old man to seek emergency help during a tech support chat. It spotted jumbled words in his messages and warned of a possible neurological episode. Doctors at Jerusalem's Shaare Zedek Medical Center confirmed a mini-stroke, known as a transient ischaemic attack, and admitted him for several days. Dr Roni Eichel says, to her knowledge, it is the first recorded case of its kind.",
+    "why_it_matters": "If your team uses ChatGPT at work, treat it as a helper, not a safety net. Make sure staff seek urgent medical help themselves, whatever a chatbot says.",
+    "category": "Applications",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+    "source_name": "BBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-11-chatgpt-flags-stroke-during-unrelated-tech-support-chat",
+    "edition_published": "2026-12-11T01:20:00+10:30"
+  }
+]
