@@ -1,0 +1,109 @@
+[
+  {
+    "headline": "Meta launches Muse for Small Business in Australia",
+    "summary": "Meta says Muse for Small Business is now live in Australia. Muse is an AI agent, meaning software that carries out tasks for you, and it connects to the business tools you already use. New connectors for Xero, Hootsuite, HubSpot, Adobe, Gusto and Zendesk join existing ones such as Shopify and Canva. Muse keeps working after you close the app, and asks for your approval before it publishes, sends or spends. Engadget reports the Adobe connector is currently limited to US users, and Meta says availability varies by market.",
+    "why_it_matters": "If you already use Xero, Shopify or Canva, you can start with Muse at no cost and approve each step before anything is published or spent.",
+    "category": "Business",
+    "source_url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+    "source_name": "Meta Newsroom",
+    "also_reported_by": [
+      "TechCrunch",
+      "Engadget"
+    ],
+    "slug": "2026-12-12-meta-launches-muse-for-small-business-in-australia",
+    "edition_published": "2026-12-12T01:20:00+10:30"
+  },
+  {
+    "headline": "Woolworths, NAB among 20-plus firms in cyber attack wave",
+    "summary": "At least 20 Australian companies and two government departments were hit by cyber attacks in the past fortnight, including NAB, Woolworths and Australia Post. The Guardian reports that up to 14 million Woolworths customers have been affected, with names, addresses, phone numbers and loyalty card numbers accessed. Woolworths suspended online services for more than four days over the Christmas period. Federal cyber security minister Tony Burke blames criminal gangs using AI tools and says attacks will increase over summer.",
+    "why_it_matters": "If you hold customers' names, phone numbers or loyalty details, review your basic security now. The minister warns attacks will keep coming over summer.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
+    "source_name": "The Guardian",
+    "also_reported_by": [
+      "iTnews",
+      "The Conversation",
+      "CNBC Technology"
+    ],
+    "slug": "2026-12-12-woolworths-nab-among-20-plus-firms-in-cyber-attack-wave",
+    "edition_published": "2026-12-12T01:20:00+10:30"
+  },
+  {
+    "headline": "Nvidia keeps ownership of cloud AI systems to curb smuggling",
+    "summary": "Nvidia CEO Jensen Huang told a closed-door House hearing that Nvidia will keep ownership of the systems it supplies to regional cloud providers. Providers must disclose end users to Nvidia and obtain any required US Commerce licences before giving access. Nvidia plans to offer its newest Vera Rubin chips to them only under this framework, which includes physical inspections. Huang's prepared remarks say the model would have addressed concerns raised about Megaspeed, a Singaporean firm.",
+    "why_it_matters": "If you rent AI computing from a regional cloud provider, you may face more questions about who uses it. Nvidia's plan requires providers to disclose end users, but it's unclear whether it reaches Australian providers.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "TechCrunch",
+      "Wired",
+      "BBC Technology",
+      "CNBC Technology"
+    ],
+    "slug": "2026-12-12-nvidia-keeps-ownership-of-cloud-ai-systems-to-curb-smuggling",
+    "edition_published": "2026-12-12T01:20:00+10:30"
+  },
+  {
+    "headline": "OpenAI and Anthropic lobby Australia on looser copyright rules",
+    "summary": "OpenAI and Anthropic are lobbying Australia to loosen copyright rules so they can train AI models on creative works. Musicians including Elton John, Jimmy Barnes and Paul Kelly have launched a campaign against the reported changes. Local media reported in September that Attorney General Michelle Rowland has floated two options, and creators would be able to opt out under both. The government says it is still consulting, and AI legislation is expected early next year.",
+    "why_it_matters": "If your business creates or publishes original content, these proposals could affect your work. Both reported options would let creators opt out, but nothing is settled yet.",
+    "category": "Safety & policy",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+    "source_name": "BBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-12-openai-and-anthropic-lobby-australia-on-looser-copyright-rul",
+    "edition_published": "2026-12-12T01:20:00+10:30"
+  },
+  {
+    "headline": "Google launches Gemini Transcribe 1 with cheaper per-minute pricing",
+    "summary": "Google has launched two speech-to-text models, Gemini Transcribe Live 1 and Gemini Transcribe 1, replacing its Gemini 3.5 versions. Transcribe 1 handles recordings up to eight hours long and separates up to eight speakers in clips under 15 minutes. The Decoder, citing Artificial Analysis, says it costs US$3.20 per 1,000 minutes, 36% less than its predecessor. Developers can use both now through the Gemini API, and they are rolling out to the Gemini app, YouTube captions, Chrome and Google Antigravity.",
+    "why_it_matters": "If your team records meetings or customer calls, longer files and up to 1,000 custom terms could save transcribing time. Google hasn't announced Australian availability, so check before you plan around it.",
+    "category": "New models",
+    "source_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "The Decoder",
+      "Google DeepMind blog"
+    ],
+    "slug": "2026-12-12-google-launches-gemini-transcribe-1-with-cheaper-per-minute",
+    "edition_published": "2026-12-12T01:20:00+10:30"
+  },
+  {
+    "headline": "Demand for forward-deployed AI engineers outpaces UK supply",
+    "summary": "Indeed postings with \"forward deployed engineer\" in the title rose 6,940% globally between January 2025 and November 2026, according to data shared with CNBC. Draup, a US talent intelligence firm, counts about 2,800 of these engineers in the UK and estimates London has 1,600 working in the role against demand for 2,300. NiCE's UK team lead, Woody Holtmere, says the role turns AI ideas into agents that work inside customers' organisations. Dwelly, a UK lettings technology company, once had a bug that sent hundreds of unnecessary compliance renewal notices to landlords, and its operations team had to apologise and rework the process.",
+    "why_it_matters": "If you're planning an AI project, keep a named person responsible for any agent's mistakes. The shortage figures are for the UK, so check how easily you can find specialist help in Australia.",
+    "category": "Business",
+    "source_url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-12-demand-for-forward-deployed-ai-engineers-outpaces-uk-supply",
+    "edition_published": "2026-12-12T01:20:00+10:30"
+  },
+  {
+    "headline": "Meta blocks Instinct agent from WhatsApp in most countries",
+    "summary": "Meta is removing Instinct, a personal AI assistant, from WhatsApp on 14 December, except in Europe, Brazil and Turkey, according to founder Noah Shinn. A Meta spokesperson says general-purpose AI assistants aren't permitted to use the WhatsApp Business API. Instinct says it has \"millions\" of users and lists other channels, including Google Messages, Telegram and Signal. The UK's Competition and Markets Authority has opened an investigation into whether Meta's blocking of rival agents breaches competition law.",
+    "why_it_matters": "If your team reaches an AI assistant through WhatsApp, don't assume it will stay there. Regulators are still contesting whether these blocks are fair to rival tools.",
+    "category": "Industry",
+    "source_url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+    "source_name": "Engadget",
+    "also_reported_by": [
+      "TechCrunch"
+    ],
+    "slug": "2026-12-12-meta-blocks-instinct-agent-from-whatsapp-in-most-countries",
+    "edition_published": "2026-12-12T01:20:00+10:30"
+  },
+  {
+    "headline": "Time names Anthropic's Dario Amodei 2026 Person of the Year",
+    "summary": "Time magazine has named Anthropic chief Dario Amodei its 2026 Person of the Year. Editor-in-chief Sam Jacobs cited his \"historic\" role in AI development, noting he cannot predict all of its effects. Time calls him a reluctant \"prophet of the AI age\" who has urged governments to regulate AI. Anthropic, maker of the Claude chatbot, recently went public, and the Guardian reports it debuted with a $1.5tn IPO.",
+    "why_it_matters": "If your team uses Claude, its maker is now a listed company, so factor that into any review of vendor risk before relying on it.",
+    "category": "Industry",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
+    "source_name": "The Guardian",
+    "also_reported_by": [
+      "BBC Technology"
+    ],
+    "slug": "2026-12-12-time-names-anthropic-s-dario-amodei-2026-person-of-the-year",
+    "edition_published": "2026-12-12T01:20:00+10:30"
+  }
+]
