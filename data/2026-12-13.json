@@ -1,0 +1,86 @@
+[
+  {
+    "headline": "OpenAI's GPT-6.3 Astra adds audio and video understanding",
+    "summary": "OpenAI released GPT-6.3 Astra on 11 December, less than a month after its predecessor. It now processes audio and video directly, and a persistent mode in Codex lets it run tasks for hours. OpenAI says it runs 25 percent faster than its predecessor in standard and fast API modes. Artificial Analysis, an independent tester, ranks it second on its intelligence index with 64 points, behind Claude Fable 5.2 at 65, at roughly a quarter of the cost per task.",
+    "why_it_matters": "If your team uses ChatGPT Plus, Pro or Business, the rollout is under way and OpenAI says allowances triple, but Australian availability isn't yet announced. If you handle call recordings or video, test it on a sample first.",
+    "category": "New models",
+    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source_name": "OpenAI News",
+    "also_reported_by": [
+      "The Decoder",
+      "The Verge",
+      "CNBC Technology"
+    ],
+    "slug": "2026-12-13-openai-s-gpt-6-3-astra-adds-audio-and-video-understanding",
+    "edition_published": "2026-12-13T01:29:00+10:30"
+  },
+  {
+    "headline": "WhatsApp rolls out optional scam alert for unknown senders",
+    "summary": "WhatsApp has begun rolling out an optional Scam Alert feature that flags suspicious messages from unknown senders. According to a Kaspersky study cited by Wired, 43 percent of messaging-based fraud cases it studied used WhatsApp. Meta says the on-device model was trained on scam conversations users reported, and it shows only the recipient a warning with options to block, report or trust the sender. The feature is in beta and starts in English-speaking countries, with other languages planned for next year. Australia is not yet announced.",
+    "why_it_matters": "If your business takes enquiries over WhatsApp, turn on Scam Alert under Settings, then Account, as it's switched off by default. Australian availability hasn't been announced yet.",
+    "category": "Safety & policy",
+    "source_url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+    "source_name": "Wired",
+    "also_reported_by": [],
+    "slug": "2026-12-13-whatsapp-rolls-out-optional-scam-alert-for-unknown-senders",
+    "edition_published": "2026-12-13T01:29:00+10:30"
+  },
+  {
+    "headline": "Gates warns of weekly cyberattacks as AI spreads",
+    "summary": "Bill Gates expects cyberattacks to happen every week over the coming year as hackers adopt more capable AI. Speaking on CNBC's Squawk Box, he warned that attacks could cost businesses their data or force them to shut down. Gates backed an AI regulator that would check powerful models for safeguards and monitoring. Microsoft's Brad Smith has also called for regulation, and CNBC reports that undisclosed vulnerabilities tripled in the third quarter from a year earlier.",
+    "why_it_matters": "If your business relies on online systems, Gates expects incidents every week next year, so review your backups and response plan now. The interview doesn't mention any Australian rules.",
+    "category": "Safety & policy",
+    "source_url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [
+      "ABC News",
+      "The Conversation"
+    ],
+    "slug": "2026-12-13-gates-warns-of-weekly-cyberattacks-as-ai-spreads",
+    "edition_published": "2026-12-13T01:29:00+10:30"
+  },
+  {
+    "headline": "Midjourney rolls out V9 image model and new website",
+    "summary": "Midjourney is moving all users to its new V9 image model and redesigning its website. The company says V9 handles longer, more complex prompts and finer detail, and can now render typography, paragraphs of text and simple diagrams. A new editing model keeps faces and characters more consistent across scenes, and a 4K upscaler replaces the 2K version. Users can switch back to V8.2 or the old interface at any time.",
+    "why_it_matters": "If your team makes images in Midjourney, the company says your saved styles should still work. Test a few key designs first, since you can switch back to V8.2.",
+    "category": "New models",
+    "source_url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2026-12-13-midjourney-rolls-out-v9-image-model-and-new-website",
+    "edition_published": "2026-12-13T01:29:00+10:30"
+  },
+  {
+    "headline": "OpenAI reportedly misses November targets, eyes 2027 IPO",
+    "summary": "According to figures reviewed by The Wall Street Journal, OpenAI missed nearly all its November quarterly targets. Its enterprise business came in 42 percent short, and total revenue rose just 3 percent from October. The weak launch of GPT-6.2 Astra is the main reason cited, with GitHub, Jane Street and OpenRouter spending 95 percent less on it than on its predecessor. Business Insider reports that an executive remains optimistic about an IPO in the first half of 2027.",
+    "why_it_matters": "If your business relies on one AI provider, its finances and model changes can affect the tools you use. Check how easily you could switch if a service changes.",
+    "category": "Industry",
+    "source_url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2026-12-13-openai-reportedly-misses-november-targets-eyes-2027-ipo",
+    "edition_published": "2026-12-13T01:29:00+10:30"
+  },
+  {
+    "headline": "David Jones discloses customer data breach",
+    "summary": "David Jones, which is in voluntary administration, has disclosed that a customer information system was breached. According to the retailer's late Friday disclosure, the accessed data includes names, email addresses, postal addresses, phone numbers, dates of birth and historical purchase details. As a temporary precaution, the retailer is suspending in-store redemptions of emailed Rewards vouchers and requiring customers to reset their passwords. Online and app redemptions continue as normal, and the company says it will contact affected customers directly.",
+    "why_it_matters": "If you hold customer records, review which personal details you store and who can access them. This breach exposed names, birth dates and purchase history.",
+    "category": "Safety & policy",
+    "source_url": "https://www.itnews.com.au/news/david-jones-customer-information-system-breached-631063?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+    "source_name": "iTnews",
+    "also_reported_by": [],
+    "slug": "2026-12-13-david-jones-discloses-customer-data-breach",
+    "edition_published": "2026-12-13T01:29:00+10:30"
+  },
+  {
+    "headline": "Coca-Cola and Prada lean into hand-made Christmas ads",
+    "summary": "Brands including Prada and Coca-Cola are using human-made or human-led Christmas ads to signal authenticity. Coca-Cola uses real people in its US campaign but has kept AI-generated trucks for its UK ad, now in a third year. In an opinion piece, Royal Holloway professor Lucy Gill-Simmen argues the handmade look alone proves little. She cites a Syracuse University and Ipsos study of 3,000 US consumers: most could not tell AI from human adverts, yet human-made ones predicted better sales.",
+    "why_it_matters": "If you use AI in your ads, shoppers often can't tell the difference, so the author argues your brief and openness about your process matter more.",
+    "category": "Trends",
+    "source_url": "https://theconversation.com/christmas-ads-in-an-ai-age-big-brands-are-promoting-the-human-touch-to-signal-authenticity-298071",
+    "source_name": "The Conversation",
+    "also_reported_by": [],
+    "slug": "2026-12-13-coca-cola-and-prada-lean-into-hand-made-christmas-ads",
+    "edition_published": "2026-12-13T01:29:00+10:30"
+  }
+]
