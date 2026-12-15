@@ -1,0 +1,111 @@
+[
+  {
+    "headline": "Google's Gemini agent gets one-thread chat makeover",
+    "summary": "Google has rebuilt its Gemini agent so users chat in one continuous thread, housed in a new Agent tab. Google says it can flag email updates, shop for products and make calls on your behalf, with background web tasks run in hardware-isolated virtual machines. Wired reports the agent is free and can also be reached by text or email. The rollout started on 14 December in Australia, the US, Canada and South Korea, with more countries planned for next year.",
+    "why_it_matters": "If your inbox and diary already live in Gmail and Calendar, this agent can work across both. Review what access you grant before connecting business accounts.",
+    "category": "New models",
+    "source_url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "TechCrunch",
+      "Wired",
+      "Ars Technica",
+      "Engadget",
+      "CNBC Technology",
+      "The Decoder"
+    ],
+    "slug": "2026-12-16-google-s-gemini-agent-gets-one-thread-chat-makeover",
+    "edition_published": "2026-12-16T01:20:00+10:30"
+  },
+  {
+    "headline": "OpenAI's Skydive lets ChatGPT drive your Mac by voice",
+    "summary": "OpenAI has begun rolling out Skydive, a feature that lets ChatGPT control your Mac while you talk to it. OpenAI says Skydive runs 17 times faster than ChatGPT's previous computer-use tool. In OpenAI's evaluations on the OSWorld 2.1 benchmark, a desktop task took about two minutes instead of 11. Skydive is rolling out in the macOS app to Pro users, except those in the EEA, Switzerland and the UK, and to all business premium users.",
+    "why_it_matters": "If your team uses ChatGPT Pro, plan for limits: OpenAI says a US$100 a month plan lasts about five hours a week of Skydive use. It's Mac only for now, and Australian availability is not yet announced.",
+    "category": "New models",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "TechCrunch",
+      "Engadget",
+      "CNBC Technology",
+      "The Decoder",
+      "OpenAI News",
+      "Fast Company"
+    ],
+    "slug": "2026-12-16-openai-s-skydive-lets-chatgpt-drive-your-mac-by-voice",
+    "edition_published": "2026-12-16T01:20:00+10:30"
+  },
+  {
+    "headline": "ATO can request AI tax chat logs in investigations",
+    "summary": "The Australian Taxation Office confirms it can request chat logs from AI tools in tax investigations. It will only seek them where AI use might be relevant, such as a suspected fraudulent invoice. The draft ATO fact sheet says AI use adds no new record rules but suggests keeping your prompts and checks. The person lodging a return stays responsible for its contents, and unchecked AI output could lead to penalties.",
+    "why_it_matters": "If you use ChatGPT for tax, keep your prompts and the AI outputs you checked. You remain responsible for what you lodge, and unchecked AI figures could bring penalties.",
+    "category": "Safety & policy",
+    "source_url": "https://ia.acs.org.au/article/2026/ato-can-seek-your-ai-tax-chat-logs.html",
+    "source_name": "Information Age",
+    "also_reported_by": [],
+    "slug": "2026-12-16-ato-can-request-ai-tax-chat-logs-in-investigations",
+    "edition_published": "2026-12-16T01:20:00+10:30"
+  },
+  {
+    "headline": "Macquarie Technology signs 15-year Anthropic lease for Sydney",
+    "summary": "Macquarie Technology has signed a 15-year lease with AI company Anthropic for a Sydney data centre. Its shares jumped as much as 26 per cent on 15 December, their best day since February 2009, according to iTnews. It is Anthropic's second Australian data centre commitment, following a Queensland site that has drawn local opposition, Reuters reports. Anthropic will be the sole tenant, with three phases due to start billing between June 2027 and fiscal 2028.",
+    "why_it_matters": "If your business uses AI tools from Anthropic, this points to long-term local data capacity. The announcement doesn't mention pricing or service changes for customers.",
+    "category": "Industry",
+    "source_url": "https://www.innovationaus.com/anthropic-inks-15-year-deal-for-second-aussie-data-centre/",
+    "source_name": "InnovationAus",
+    "also_reported_by": [
+      "iTnews"
+    ],
+    "slug": "2026-12-16-macquarie-technology-signs-15-year-anthropic-lease-for-sydne",
+    "edition_published": "2026-12-16T01:20:00+10:30"
+  },
+  {
+    "headline": "NDIA ordered to fund stroke survivor's ChatGPT subscription",
+    "summary": "Australia's Administrative Review Tribunal has ordered the National Disability Insurance Agency (NDIA) to fund a stroke survivor's ChatGPT subscription, in a ruling dated 26 November. The order covers Melbourne media producer Kristopher Vanston, 41, on the cheaper $154.99 per month ChatGPT Pro plan, not the $300 tier he pays for. The tribunal found the tool a \"reasonable and necessary support\" for him, and NDIA says it is still considering whether to appeal. Other recent tribunal cases have refused AI subscriptions, so outcomes vary.",
+    "why_it_matters": "If you deliver NDIS-funded services, note that tribunals have ruled both ways on funding AI subscriptions, and each case turned on individual evidence. NDIA may still appeal this ruling.",
+    "category": "Safety & policy",
+    "source_url": "https://ia.acs.org.au/article/2026/ndia-told-to-fund-stroke-survivor-s-chatgpt-plan.html",
+    "source_name": "Information Age",
+    "also_reported_by": [],
+    "slug": "2026-12-16-ndia-ordered-to-fund-stroke-survivor-s-chatgpt-subscription",
+    "edition_published": "2026-12-16T01:20:00+10:30"
+  },
+  {
+    "headline": "Anthropic lets Claude users build phone home screen widgets",
+    "summary": "Anthropic has launched a beta feature on 15 December that turns text prompts into Claude home screen widgets. Widgets can refresh every 15 to 60 minutes, even when Claude is closed, the company says. The beta is open to Pro, Max and Ultra subscribers on iOS 26.4 or Android 12 and later. Widget creation and updates count toward usage limits, and Australian availability is not yet announced.",
+    "why_it_matters": "If your team pays for Claude Pro, Max or Ultra, widgets could keep meeting details or deadlines in view. Creating widgets and their refreshes use your usage limits, so start with one or two.",
+    "category": "New models",
+    "source_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "Engadget",
+      "The Decoder"
+    ],
+    "slug": "2026-12-16-anthropic-lets-claude-users-build-phone-home-screen-widgets",
+    "edition_published": "2026-12-16T01:20:00+10:30"
+  },
+  {
+    "headline": "UK regulator orders Meta to reopen WhatsApp to AI agents",
+    "summary": "Britain's Competition and Markets Authority has ordered Meta to let AI agents other than its own Muse operate on WhatsApp in the UK. The interim order applies while the regulator checks whether Meta abused its dominant position by blocking rival chatbots. It follows Instinct, a personal AI assistant, saying its agent must stop serving WhatsApp users after 14 December. Meta says its policy covers all AI assistants and that there is no reason for the regulator to intervene.",
+    "why_it_matters": "If customers reach your business through an AI chatbot on WhatsApp, check whether your provider still works there. This UK order doesn't cover Australia, and no Australian action is mentioned.",
+    "category": "Safety & policy",
+    "source_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "Engadget"
+    ],
+    "slug": "2026-12-16-uk-regulator-orders-meta-to-reopen-whatsapp-to-ai-agents",
+    "edition_published": "2026-12-16T01:20:00+10:30"
+  },
+  {
+    "headline": "Guardian poll finds 70% of voters want independent AI testing",
+    "summary": "A December Guardian Essential poll of 1,010 voters shows strong unease about AI. Fifty-two per cent worry AI will take all or some of their job, while 70% want independent testing of AI safety. Sixty-eight per cent back a ban on self-improving AI in Australia, plus global agreements to regulate it. Peter Lewis, chair of Essential Media, says getting AI settings right could help the government stabilise.",
+    "why_it_matters": "If your staff or customers share these worries, explain how you use AI and where people stay in charge. The poll suggests AI rules could become a major talking point in 2027.",
+    "category": "Trends",
+    "source_url": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-16-guardian-poll-finds-70-of-voters-want-independent-ai-testing",
+    "edition_published": "2026-12-16T01:20:00+10:30"
+  }
+]
