@@ -1,0 +1,101 @@
+[
+  {
+    "headline": "Four US states sue AI giants over risky model development",
+    "summary": "Four US states have sued OpenAI, Anthropic, Google, Meta and SpaceX to halt development of high-risk AI. Filed on Wednesday, 16 December, in a Rhode Island federal court, the case also names Alibaba and DeepSeek. The states want firms to pause high-risk releases until independent monitors verify they are \"reasonably safe\". The complaint alleges negligence and breaches of children's privacy law, and it seeks no financial penalties.",
+    "why_it_matters": "This is a US court case, and the sources don't say it changes Australian rules. If your team uses these firms' tools, a granted injunction could delay new releases.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "The Guardian",
+      "BBC Technology",
+      "CNBC Technology"
+    ],
+    "slug": "2026-12-17-four-us-states-sue-ai-giants-over-risky-model-development",
+    "edition_published": "2026-12-17T01:20:00+10:30"
+  },
+  {
+    "headline": "OpenAI data shows AI leaders widening their lead",
+    "summary": "OpenAI's analysis finds typical companies more than doubled their AI use in 2026. Yet the top 10 percent widened their lead, generating 8.1 times as many output tokens per active user as mid-table firms in November, up from 4.9 times in May. Tokens are the chunks of text AI firms bill by. OpenAI says AI agents, programs that carry out tasks on their own, now produce 76 percent of enterprise AI output, up from 38 percent six months earlier.",
+    "why_it_matters": "If you use OpenAI's business tools, its Enterprise Signals feature lets you compare your metrics with leading companies. Treat the gap as OpenAI's reading, since the company sells these tools.",
+    "category": "Business",
+    "source_url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2026-12-17-openai-data-shows-ai-leaders-widening-their-lead",
+    "edition_published": "2026-12-17T01:20:00+10:30"
+  },
+  {
+    "headline": "Google opens Gemini's Mac computer use to free users",
+    "summary": "Google says free Gemini accounts can now use Computer Use in the Mac app, so Gemini can handle repetitive desktop tasks. The feature runs in a background window with a live preview in chat, leaving your screen and cursor free. It was previously limited to paid AI Plus, Pro and Ultra subscribers, and is available in English for users over 18 in the US, India, Japan and Korea. No Australian launch has been announced.",
+    "why_it_matters": "If your team works on a Mac, you can test Gemini on repetitive jobs like form filling for free, but Australian access hasn't been announced. Check which apps it can reach before you let it run.",
+    "category": "Applications",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "Engadget",
+      "The Decoder"
+    ],
+    "slug": "2026-12-17-google-opens-gemini-s-mac-computer-use-to-free-users",
+    "edition_published": "2026-12-17T01:20:00+10:30"
+  },
+  {
+    "headline": "Temper Trap criticise Albanese over song used without permission",
+    "summary": "Australian rock band Temper Trap say Prime Minister Anthony Albanese posted a video using their song Sweet Disposition without permission. The clip showed Albanese with OpenAI chief Sam Altman at the G20 in Miami and used a cover by US guitarist Feeling Blew, which was not credited. The band says the move promotes an AI agenda that could undermine creators' rights. The video was deleted after Guardian Australia contacted the prime minister's office.",
+    "why_it_matters": "If your business posts music or video online, check you have permission and credit the creators before publishing. Unlicensed use can draw public criticism, as this case shows.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+    "source_name": "The Guardian",
+    "also_reported_by": [
+      "ABC News"
+    ],
+    "slug": "2026-12-17-temper-trap-criticise-albanese-over-song-used-without-permis",
+    "edition_published": "2026-12-17T01:20:00+10:30"
+  },
+  {
+    "headline": "Adobe lets Photoshop users switch off generative AI features",
+    "summary": "Adobe is rolling out a setting that switches off all generative AI features in Photoshop and Lightroom. It follows photographer complaints and a New York Times request that freelancers avoid the newest Photoshop version's AI features. Users untick \"Enable generative AI features\" in Settings after updating to Photoshop 28.1, Lightroom Classic 16.1 or Lightroom 10.1. Generative Fill, Remove and Expand are disabled, while tools that don't use generative AI, such as Subject Select and Masking, still work.",
+    "why_it_matters": "If your team edits photos or marketing images in Adobe apps, you'll need the updated versions to get the switch. Adobe's labels only flag that an AI edit happened, not which area changed.",
+    "category": "Applications",
+    "source_url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [],
+    "slug": "2026-12-17-adobe-lets-photoshop-users-switch-off-generative-ai-features",
+    "edition_published": "2026-12-17T01:20:00+10:30"
+  },
+  {
+    "headline": "Apple caps free Siri AI requests, nudges iCloud upgrades",
+    "summary": "Apple has introduced daily limits on advanced Siri AI requests, arriving with iOS 27.3 on Monday. Once a device hits its allowance, advanced requests pause until it resets around midnight, unless the user upgrades to a qualifying iCloud+ plan. Apple calls the free allowance \"generous\" but does not disclose the figure. In testing reported by CNBC, the free daily allowance fell from 320 to 20 requests per device, a cut of nearly 94%. Australian availability is not yet announced.",
+    "why_it_matters": "If your team uses Siri for multi-step tasks, expect pauses once free daily limits run out. Plan around that before making it part of daily workflows.",
+    "category": "New models",
+    "source_url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-17-apple-caps-free-siri-ai-requests-nudges-icloud-upgrades",
+    "edition_published": "2026-12-17T01:20:00+10:30"
+  },
+  {
+    "headline": "Meta rolls out teen scroll breaks and feed controls",
+    "summary": "Meta has started rolling out teen protections on Instagram and Facebook in the US, including scroll-break reminders. Teens get a prompt after every 15 minutes of continuous use, plus more at 60 and 90 minutes a day. Parents can also require a chronological feed instead of an algorithmic one. Meta says these changes are the first phase of an August settlement with 52 US state attorneys general, and it is urging TikTok and YouTube to match them. Google, TikTok and Snap did not respond to the BBC's request for comment.",
+    "why_it_matters": "If you advertise on Instagram or Facebook to US customers, some teen feeds may now show chronological posts, and stricter daily time limits follow in February. Not yet announced for Australia.",
+    "category": "Safety & policy",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+    "source_name": "BBC Technology",
+    "also_reported_by": [
+      "Meta Newsroom"
+    ],
+    "slug": "2026-12-17-meta-rolls-out-teen-scroll-breaks-and-feed-controls",
+    "edition_published": "2026-12-17T01:20:00+10:30"
+  },
+  {
+    "headline": "Shopping agents face a trust test after Woolworths breach",
+    "summary": "In an analysis for The Conversation, Massey University marketing professor Bodo Lang argues that shoppers should let AI agents research gifts but keep control of payments. He points to Woolworths disclosing in early December that criminals accessed a customer database holding around 14 million Australian records, although card and bank details were not taken. A Deloitte survey found only 16% of consumers trust AI agents to complete a purchase. Lang recommends setting spending limits and requiring confirmation before any payment.",
+    "why_it_matters": "If you sell online, expect customers to ask how their data is protected before AI agents buy on their behalf. If you let an agent make purchases for you, set a spending limit and require confirmation first.",
+    "category": "Business",
+    "source_url": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176",
+    "source_name": "The Conversation",
+    "also_reported_by": [],
+    "slug": "2026-12-17-shopping-agents-face-a-trust-test-after-woolworths-breach",
+    "edition_published": "2026-12-17T01:20:00+10:30"
+  }
+]
