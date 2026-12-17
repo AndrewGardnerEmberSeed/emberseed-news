@@ -1,0 +1,110 @@
+[
+  {
+    "headline": "Google lets schools drop AI from Search after FTC deal",
+    "summary": "Google will pay US$1 billion to settle US Federal Trade Commission claims about Gemini and children. The FTC alleged Gemini reached under-13s without parental consent, breaching the Children's Online Privacy Protection Act. Google says K-12 school administrators can soon choose Search without AI Overviews, AI Mode or Lens, and parents can do the same. The changes reverse Google's November plan to cut Search access for schools that disabled AI.",
+    "why_it_matters": "If your children use Google accounts at school, Google says parents will also get controls to switch off AI in Search, rolling out in the months ahead. Australian timing has not yet been announced.",
+    "category": "Safety & policy",
+    "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "The Verge",
+      "Ars Technica",
+      "Engadget",
+      "The Guardian",
+      "BBC Technology",
+      "The Decoder",
+      "InnovationAus"
+    ],
+    "slug": "2026-12-18-google-lets-schools-drop-ai-from-search-after-ftc-deal",
+    "edition_published": "2026-12-18T01:23:00+10:30"
+  },
+  {
+    "headline": "HSBC keeps AI agents out of customer bank accounts",
+    "summary": "HSBC is blocking AI agents from accessing its customers' accounts, warning that autonomous assistants could \"go astray\". The bank, which has 41 million customers globally, says banking needs a \"safe route\" for agents before it fully embraces them. In an opinion piece for the Times, chief AI officer David Rice says HSBC will help set industry standards so customers can \"use the agents they choose\". No major UK bank has yet let agents such as OpenAI's dots or Meta's Muse connect to customer accounts, the Guardian reports.",
+    "why_it_matters": "If you give an AI agent access to your accounts, ask your bank who covers mistakes. HSBC is blocking such access, and US banks have warned customers they carry the risk.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+    "source_name": "The Guardian",
+    "also_reported_by": [
+      "The Verge"
+    ],
+    "slug": "2026-12-18-hsbc-keeps-ai-agents-out-of-customer-bank-accounts",
+    "edition_published": "2026-12-18T01:23:00+10:30"
+  },
+  {
+    "headline": "Google limits new Titanium cyber model to vetted partners",
+    "summary": "Google has launched Titanium, its first model built specifically for cybersecurity, but only to a small group of vetted partners. Google says it covers seven security tasks, from finding software flaws to analysing malware. In a 48-hour test, Google says five outside researchers found more than 100 previously unknown critical vulnerabilities, which they have disclosed or are disclosing. Access runs through Fairwind Beacon, a new tier for government, red teams and infrastructure operators.",
+    "why_it_matters": "Titanium isn't open to small businesses, and no Australian launch has been announced. If your IT provider uses Wiz, watch for its Red Agent testing tool, now in private preview.",
+    "category": "New models",
+    "source_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "CNBC Technology",
+      "The Decoder",
+      "Google Keyword"
+    ],
+    "slug": "2026-12-18-google-limits-new-titanium-cyber-model-to-vetted-partners",
+    "edition_published": "2026-12-18T01:23:00+10:30"
+  },
+  {
+    "headline": "Deloitte finds AI could disrupt 86 Australian occupations",
+    "summary": "Deloitte Access Economics estimates AI could disrupt 86 Australian occupations, covering over a quarter of jobs. Its Employment Forecasts report expects annual growth in those roles to slow from 1.6 per cent to 0.6 per cent, which it equates to 147,000 jobs lost. Roles such as chief executives and finance managers are forecast to grow faster with AI, from 1.4 to 2.3 per cent. Deloitte partner David Rumbens says the disruption is concentrated among early-career staff.",
+    "why_it_matters": "If you hire early-career staff, Deloitte's findings suggest entry-level roles in AI-exposed jobs are shrinking, so plan their training now.",
+    "category": "Business",
+    "source_url": "https://ia.acs.org.au/article/2026/ai-threatens-more-than-a-quarter-of-australian-jobs.html",
+    "source_name": "Information Age",
+    "also_reported_by": [],
+    "slug": "2026-12-18-deloitte-finds-ai-could-disrupt-86-australian-occupations",
+    "edition_published": "2026-12-18T01:23:00+10:30"
+  },
+  {
+    "headline": "Meta rolls out Muse agent to US smart glasses",
+    "summary": "Meta is rolling out its AI agent Muse to its smart glasses in the US as a beta. Wearers can wake it by saying its name, and it can see their conversation history from other devices. Several features, including some music, calling and messaging, aren't supported yet, and the glasses run one assistant at a time. Muse use also counts toward a weekly free allowance before a Meta AI subscription kicks in.",
+    "why_it_matters": "If your team is considering Meta glasses, Muse hasn't been announced for Australia, and the US beta lacks several features, so check which assistant they'll actually use.",
+    "category": "New models",
+    "source_url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "The Verge",
+      "Engadget",
+      "The Decoder"
+    ],
+    "slug": "2026-12-18-meta-rolls-out-muse-agent-to-us-smart-glasses",
+    "edition_published": "2026-12-18T01:23:00+10:30"
+  },
+  {
+    "headline": "Microsoft and Amazon sign on to Trump's AI safety accord",
+    "summary": "Amazon and Microsoft have joined the White House Accord on Super Intelligence, a voluntary AI safety pact. Trump says he approved the move. The six original signers, including Google, Meta, OpenAI and Nvidia, signed in September. The pact asks companies to monitor advanced AI models for safety risks during training and deployment. The original signers agreed on 3 December to hire outside auditors and publish internal control plans by 31 December. Trump did not say whether Amazon and Microsoft would follow that timetable.",
+    "why_it_matters": "If you use Microsoft or Amazon AI services, the pact is voluntary rather than law, so ask your provider which safety checks they have published.",
+    "category": "Safety & policy",
+    "source_url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [
+      "BBC Technology"
+    ],
+    "slug": "2026-12-18-microsoft-and-amazon-sign-on-to-trump-s-ai-safety-accord",
+    "edition_published": "2026-12-18T01:23:00+10:30"
+  },
+  {
+    "headline": "Ramp raises US$3B at US$78B valuation",
+    "summary": "US expense platform Ramp is raising US$3 billion at a US$78 billion valuation, TechCrunch reports. The new shares bring fresh cash, which Ramp says will fund its AI tools and financial platform. Those tools include Router, which picks the best AI model for each task on performance and cost. Ramp expects US$2.5 billion in annualised revenue by the end of 2026, and a source told TechCrunch an employee share sale is planned this month.",
+    "why_it_matters": "If you're comparing spend-management software, Ramp's claim that its median customer saved 7.5% is company data, so test it against your own spending. Its products are not yet announced for Australia.",
+    "category": "Industry",
+    "source_url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [],
+    "slug": "2026-12-18-ramp-raises-us-3b-at-us-78b-valuation",
+    "edition_published": "2026-12-18T01:23:00+10:30"
+  },
+  {
+    "headline": "Valve cancels Steam Next Fest as game releases surge",
+    "summary": "Valve has cancelled the February 2027 Steam Next Fest, citing a \"substantial increase in games\" on its platform. According to independent tracker SteamDB, more than 6,000 games were released on Steam in November, up 185% on the same month a year earlier. Valve has not mentioned AI, though commentators suggest AI-made clones are partly toLame. Developers say clones of a viral demo can appear within 48 hours of it taking off.",
+    "why_it_matters": "If you sell digital products on a busy online marketplace, expect more copycats and harder discovery. Think carefully before posting unfinished work publicly, as look-alikes can appear within days of a hit.",
+    "category": "Gaming & entertainment",
+    "source_url": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-18-valve-cancels-steam-next-fest-as-game-releases-surge",
+    "edition_published": "2026-12-18T01:23:00+10:30"
+  }
+]
