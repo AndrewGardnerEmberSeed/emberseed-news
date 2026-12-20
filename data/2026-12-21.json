@@ -1,0 +1,82 @@
+[
+  {
+    "headline": "OpenAI's Skydive lets ChatGPT drive your computer by voice",
+    "summary": "OpenAI has launched Skydive, which lets ChatGPT control a computer in real time by voice or text. It reads the screen, moves the pointer, clicks, types and switches apps, and users can watch or take over. Plus and Business Standard subscribers can try it free on Windows and macOS until 2 January, for up to one hour a week; Australian availability is not yet announced. Wired's reviewer found it fast and precise, but wouldn't feel comfortable recommending it.",
+    "why_it_matters": "If your team uses ChatGPT, treat Skydive as a supervised trial. OpenAI recommends staying nearby while it works, so keep someone watching.",
+    "category": "New models",
+    "source_url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+    "source_name": "The Decoder",
+    "also_reported_by": [
+      "Wired",
+      "Fast Company"
+    ],
+    "slug": "2026-12-21-openai-s-skydive-lets-chatgpt-drive-your-computer-by-voice",
+    "edition_published": "2026-12-21T01:20:00+10:30"
+  },
+  {
+    "headline": "Australian cyber-attacks expected to rise as criminals adopt AI",
+    "summary": "More than 60 Australian businesses and several state and federal agencies have been hit by cyber-attacks since early December, exposing personal information of millions of people. Home Affairs Minister Tony Burke told the Saturday Paper that attacks are likely to increase over the coming months, as criminals use cheap, easy-to-use AI tools. The Australian Signals Directorate says some software flaws are exploited within 48 hours of a fix being released. National cabinet meets this week to discuss the threat.",
+    "why_it_matters": "If you run a small business, install security updates quickly and plan for holiday staffing gaps. The ASD warns that reduced staffing over the break leaves organisations more exposed.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-21-australian-cyber-attacks-expected-to-rise-as-criminals-adopt",
+    "edition_published": "2026-12-21T01:20:00+10:30"
+  },
+  {
+    "headline": "Kinn Thai removes AI-altered restaurant photos after backlash",
+    "summary": "Canberra restaurant Kinn Thai Canberra has removed a series of social media images after AI tools altered the diners in them. In one group photo, a guest's face and ethnicity were replaced, and in another, a diner was erased, according to ABC News. Google's SynthID Detector confirmed that the images were AI-generated or altered. The restaurant apologised, saying it used AI tools to \"create more variety\" and is reviewing its social media practices.",
+    "why_it_matters": "If you post photos of customers or staff, get their permission and be upfront about any AI edits. Altering or removing people can cost you trust quickly.",
+    "category": "Business",
+    "source_url": "https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864",
+    "source_name": "ABC News",
+    "also_reported_by": [],
+    "slug": "2026-12-21-kinn-thai-removes-ai-altered-restaurant-photos-after-backlas",
+    "edition_published": "2026-12-21T01:20:00+10:30"
+  },
+  {
+    "headline": "Wells Fargo puts customers on the hook for AI bots",
+    "summary": "AI agents can now phone businesses for you, using a synthetic voice and adapting to replies. Security firm Pindrop counted more than 2.6 million bot-made calls since July, to businesses it monitors in the US alone. US bank Wells Fargo now makes customers responsible for anything their own AI agents do, online or on the phone. The UK Association of British Insurers, noting AI firms face lighter rules than insurers, will engage regulators on safeguards.",
+    "why_it_matters": "If you hand an AI agent your calls, you may carry the risk for what it agrees to. Check the terms of your bank and suppliers before letting a bot give details or authorise changes.",
+    "category": "Safety & policy",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+    "source_name": "BBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-21-wells-fargo-puts-customers-on-the-hook-for-ai-bots",
+    "edition_published": "2026-12-21T01:20:00+10:30"
+  },
+  {
+    "headline": "Experts flag privacy risks in AI toys for kids",
+    "summary": "Play therapist Kate Renshaw is urging Australian lawmakers to ban AI toys for children under five, citing privacy and developmental concerns. These smart toys use microphones to record interactions and upload what children say to online chatbots. New York and California have each passed laws banning AI chatbot toys, but neither takes effect until next year. Amazon Australia lists one AI companion with a recommended age of 16 to 18, yet its images show only young children.",
+    "why_it_matters": "If you buy or sell children's toys, check whether a device records voices and uploads them online, and whether parents can delete that data. No Australian ban has been announced.",
+    "category": "Safety & policy",
+    "source_url": "https://www.abc.net.au/news/2026-12-20/ai-toys-could-threaten-childhood-privacy/107513550",
+    "source_name": "ABC News",
+    "also_reported_by": [],
+    "slug": "2026-12-21-experts-flag-privacy-risks-in-ai-toys-for-kids",
+    "edition_published": "2026-12-21T01:20:00+10:30"
+  },
+  {
+    "headline": "Asos's AI models spark calls for disclosure",
+    "summary": "Modelling agencies want fashion brands forced to declare AI-generated models in their ads. A Guardian investigation found Asos used some computer-generated models on its website without telling shoppers they are not real. The Guardian ran five Asos images through a detection tool from Reality Defender, and all five were flagged as manipulated. Asos says it combines physical shoots with human and AI-generated models, and every product is still photographed.",
+    "why_it_matters": "If you use AI-generated people in your product photos, consider labelling them, since customers may expect to know. The article says UK brands aren't legally required to disclose this, and Australian rules aren't covered.",
+    "category": "Business",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-21-asos-s-ai-models-spark-calls-for-disclosure",
+    "edition_published": "2026-12-21T01:20:00+10:30"
+  },
+  {
+    "headline": "Take-Two targets bootleg GTA VI PC builds on GitHub",
+    "summary": "GitHub published copyright takedown notices from Take-Two Interactive on 15 December, targeting several unofficial GTA VI PC builds. Fans used AI coding tools to run the game on PCs after an Xbox build leaked. Rockstar has not announced a PC launch date, and neither company responded to CNBC's requests for comment. Analyst Doug Creutz of TD Cowen expects a 2027 PC release and calls the likely effect on official PC sales \"insignificant\".",
+    "why_it_matters": "If your staff use AI coding tools, check usage caps and copyright rules. One developer said on Reddit they had used up their employer's weekly Claude allowance, and a screenshot later showed their access disabled.",
+    "category": "Gaming & entertainment",
+    "source_url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-21-take-two-targets-bootleg-gta-vi-pc-builds-on-github",
+    "edition_published": "2026-12-21T01:20:00+10:30"
+  }
+]
