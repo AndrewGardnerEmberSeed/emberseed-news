@@ -1,0 +1,106 @@
+[
+  {
+    "headline": "Google pulls post linking AI search to fewer website clicks",
+    "summary": "Google has deleted a Cloud blog post that said \"far fewer people\" now click through to cited sources. Published 15 December, the post called the \"contract between websites and crawlers\" \"breaking.\" Google says its Cloud Networking team wrote it for customers focused on specific AI agent crawling uses, but it was framed too broadly and didn't reflect Search guidance. Google apologises for an \"editorial lapse.\" Search head Liz Reid said in August 2025 that clicks were \"relatively stable.\"",
+    "why_it_matters": "If your sales rely on web visits, plan for fewer clicks from AI answers and check that AI crawlers can read your pages. Google's Search team still says overall clicks are relatively stable.",
+    "category": "Trends",
+    "source_url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "TechCrunch"
+    ],
+    "slug": "2026-12-23-google-pulls-post-linking-ai-search-to-fewer-website-clicks",
+    "edition_published": "2026-12-23T01:20:00+10:30"
+  },
+  {
+    "headline": "Anthropic launches Claude 5.6 models with research limits",
+    "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on 21 December, at the same per-token prices as their predecessors; Australian pricing is not yet announced. Sonnet 5.6 is now the default model on the free plan. For Opus 5.6, Anthropic now blocks help with LLM pretraining, the earliest stage of building a large language model. Anthropic's blog post says the limits don't cover its own internal models, which has drawn criticism.",
+    "why_it_matters": "If your team uses Claude for work, prices stay the same, but Anthropic warns that some harmless requests may be blocked at first.",
+    "category": "New models",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "TechCrunch",
+      "The Decoder"
+    ],
+    "slug": "2026-12-23-anthropic-launches-claude-5-6-models-with-research-limits",
+    "edition_published": "2026-12-23T01:20:00+10:30"
+  },
+  {
+    "headline": "AI reshaped 2026 work rather than wiping out jobs",
+    "summary": "Tech executives predicted AI would wipe out half of white-collar jobs, but the Guardian's year-end review says the predicted \"jobpocalypse\" has yet to arrive. Instead, AI changed how software developers code and how companies, including Meta, are structured. Harvard economist Jason Furman says AI has improved far faster than its economic impact, as organisations struggle to integrate it. Junior job openings shrank through 2026, and a group of Meta employees is suing, alleging the company's AI targeted them for layoffs.",
+    "why_it_matters": "If you're adopting AI, consider starting small. BCG's Julie Bedard says companies are now focusing on three to five major workflows where they can measure results, rather than using AI for everything.",
+    "category": "Trends",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-23-ai-reshaped-2026-work-rather-than-wiping-out-jobs",
+    "edition_published": "2026-12-23T01:20:00+10:30"
+  },
+  {
+    "headline": "Meta's Muse agents can now plan with friends' agents",
+    "summary": "Meta has launched Muse Network, letting personal Muse AI agents coordinate with those owned by friends, family and colleagues. Meta says the agents can compare schedules and sort out plans such as school pickups or birthday dinners. Each person keeps control of their own Muse, and users can watch the agents' conversations live and step in. Australian availability is not yet announced, and Meta says WhatsApp support is coming.",
+    "why_it_matters": "If you use Muse, each connection has its own permissions, so review them before linking with staff, clients or suppliers. Muse Network's Australian launch is not yet confirmed.",
+    "category": "Applications",
+    "source_url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "Engadget",
+      "The Decoder",
+      "Meta Newsroom",
+      "TechCrunch"
+    ],
+    "slug": "2026-12-23-meta-s-muse-agents-can-now-plan-with-friends-agents",
+    "edition_published": "2026-12-23T01:20:00+10:30"
+  },
+  {
+    "headline": "US Congress sends AI chip export curbs to Trump",
+    "summary": "The US House voted 331-0 on Monday, 21 December, to send a package of AI chip export bills to President Donald Trump, after the Senate passed it by unanimous consent. The package combines the AI Overwatch Act, the Chip Security Act and the MATCH Act. Certain AI chips sold overseas would need location checks, with Commerce given a year to set the rules. It is not yet clear whether Trump will sign, and China's foreign ministry has warned it may respond.",
+    "why_it_matters": "If your business buys AI hardware or cloud services from US suppliers, expect more questions about where equipment ends up. The bill is US law, and the sources don't say how it would affect Australian buyers.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "Wired",
+      "Engadget",
+      "The Guardian",
+      "CNBC Technology",
+      "BBC Technology"
+    ],
+    "slug": "2026-12-23-us-congress-sends-ai-chip-export-curbs-to-trump",
+    "edition_published": "2026-12-23T01:20:00+10:30"
+  },
+  {
+    "headline": "SAP enters exclusive talks to buy Pigment",
+    "summary": "SAP has entered exclusive talks to buy Pigment, a Paris-based business planning startup, according to a statement on Tuesday. Terms weren't disclosed, but an unnamed source told CNBC the price is US$3 billion, SAP's priciest deal since 2019. Pigment's AI agent gives finance teams quick answers and dashboards drawn from accounting, sales and HR programs. The deal is due to close in the first half of 2027, and both companies declined to comment.",
+    "why_it_matters": "If your finance team uses planning software, ask whether it can link to chatbots like ChatGPT or Claude. The deal isn't due to close until the first half of 2027.",
+    "category": "Industry",
+    "source_url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-23-sap-enters-exclusive-talks-to-buy-pigment",
+    "edition_published": "2026-12-23T01:20:00+10:30"
+  },
+  {
+    "headline": "Proton launches private translator covering 75 languages",
+    "summary": "Swiss privacy company Proton released Proton Translate on 21 December, a web tool it says covers 75 languages. Proton says browsers encrypt files before upload, though its servers must decrypt them to translate. The company says it keeps no request logs and won't use stored data to train its AI models. Free users can translate 2,000 characters at a time without an account, and paid Proton plans get 10,000.",
+    "why_it_matters": "If you translate contracts, financial records or medical files, compare how each tool handles your data before uploading. Proton Translate is web-only for now, and its availability in Australia is not yet announced.",
+    "category": "New models",
+    "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [],
+    "slug": "2026-12-23-proton-launches-private-translator-covering-75-languages",
+    "edition_published": "2026-12-23T01:20:00+10:30"
+  },
+  {
+    "headline": "US nurses say AI scheduling tools add strain",
+    "summary": "Nurses across the US say hospital AI tools are adding strain to already stretched wards. A National Nurses United survey of more than 250 nurses ties Timpani, Palantir-built scheduling software, to short staffing. HCA says its nurses receive 98% of their scheduling preferences, and that Timpani makes shift swaps easier. Palantir says its software does not make decisions for hospitals or healthcare workers.",
+    "why_it_matters": "If you plan to roll out AI for rosters or records, consult staff first. US nurses say their tools arrived with few warnings and little feedback.",
+    "category": "Business",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-23-us-nurses-say-ai-scheduling-tools-add-strain",
+    "edition_published": "2026-12-23T01:20:00+10:30"
+  }
+]
