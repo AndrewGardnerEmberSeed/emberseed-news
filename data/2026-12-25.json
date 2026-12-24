@@ -1,0 +1,85 @@
+[
+  {
+    "headline": "Amazon Australia pulls AI chatbot toys after ABC investigation",
+    "summary": "Amazon Australia has pulled AI chatbot toys from sale after an ABC investigation. The ABC found two toys, marketed to children as young as three, gave a chemical weapon recipe and described sexual role-play during short tests. Amazon says brands must now be pre-approved and meet extra safety and privacy requirements to sell AI-enabled toys. Other AI toys were still listed on its Australian site after the policy took effect, the ABC found.",
+    "why_it_matters": "If you sell toys on Amazon Australia, AI-enabled products now need pre-approval and extra safety and privacy checks. If you're a parent, experts advise supervising these toys closely.",
+    "category": "Safety & policy",
+    "source_url": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202",
+    "source_name": "ABC News",
+    "also_reported_by": [],
+    "slug": "2026-12-25-amazon-australia-pulls-ai-chatbot-toys-after-abc-investigati",
+    "edition_published": "2026-12-25T01:20:00+10:30"
+  },
+  {
+    "headline": "OpenAI's Altman proposes US agency to oversee advanced AI",
+    "summary": "OpenAI CEO Sam Altman has called on the US government to create a new federal agency to protect the public from AI harms. Writing on X, he said models are now smarter than people in some important ways, which he described as a shift needing federal attention. Under his proposal, the agency would oversee only the most capable labs, setting common capability limits and requiring safety cases before those limits are exceeded. Altman says it would eventually limit how smart AI can be relative to people, though other AI leaders have yet to respond.",
+    "why_it_matters": "If your business relies on AI tools, this proposal would target only the most capable systems that could cause catastrophic harm. Treat it as a policy watch item for now, not a change to your current setup.",
+    "category": "Safety & policy",
+    "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [
+      "The Decoder"
+    ],
+    "slug": "2026-12-25-openai-s-altman-proposes-us-agency-to-oversee-advanced-ai",
+    "edition_published": "2026-12-25T01:20:00+10:30"
+  },
+  {
+    "headline": "AI-assisted cyberattacks surge as experts warn of 2027",
+    "summary": "AI tools are helping hackers move faster, and Cloudflare says calls to its cyberattack response team have risen 3,000% since 1 December. CrowdStrike told Axios it saw roughly 600 AI-assisted intrusions in October and November, while an FBI official says attacks that once took weeks now happen in under three hours. Australian supermarket Woolworths has had online shopping offline since 8 December after an attack, and it will stay offline until 2027. Experts quoted by CNBC say 2027 will bring no immediate relief from attacks.",
+    "why_it_matters": "If you sell online, lock down test and staging sites as tightly as your live store, because attackers are hitting those weaker sites first.",
+    "category": "Safety & policy",
+    "source_url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [
+      "TechCrunch"
+    ],
+    "slug": "2026-12-25-ai-assisted-cyberattacks-surge-as-experts-warn-of-2027",
+    "edition_published": "2026-12-25T01:20:00+10:30"
+  },
+  {
+    "headline": "Immortal Protocols' $99 Violet Phone lets you vibe-code apps",
+    "summary": "Immortal Protocols is set to ship its $99 Violet Phone, which runs an open-source operating system called VioletOS instead of Android or iOS. The phone comes with only six apps, so owners build their own by describing them to AI coding tools, using a free companion app on a Mac. The hardware is a repurposed 2024 Motorola Moto G Play, and it works only with T-Mobile, offering LTE data with no calls or texts, not even to 911. The company says limited deliveries will arrive by Christmas, and a free interactive demo is on its website.",
+    "why_it_matters": "If you're considering this as a cheap work phone, hold off: it can't make calls or texts, and it's not yet announced for Australia.",
+    "category": "New models",
+    "source_url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "Engadget"
+    ],
+    "slug": "2026-12-25-immortal-protocols-99-violet-phone-lets-you-vibe-code-apps",
+    "edition_published": "2026-12-25T01:20:00+10:30"
+  },
+  {
+    "headline": "OpenAI, Anthropic and Meta bet big on AI voice tools",
+    "summary": "In recent weeks, OpenAI, Anthropic and Meta have all launched tools for completing tasks by speaking. OpenAI's new Skydive lets people control a computer by talking to it; no Australian launch has been announced. Anthropic added quick write, a beta that lets people talk instead of type in almost any app or website, while Meta announced Muse Realtime Voice, a speech-to-speech model. Gartner expects speech models to handle more than 70% of enterprise voice interactions autonomously by 2030, up from under 10% this year.",
+    "why_it_matters": "If your team starts using voice tools, check usage limits first. OpenAI says five hours of Skydive could use up a Business Premium plan's entire allowance.",
+    "category": "Trends",
+    "source_url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-25-openai-anthropic-and-meta-bet-big-on-ai-voice-tools",
+    "edition_published": "2026-12-25T01:20:00+10:30"
+  },
+  {
+    "headline": "ChatGPT and Codex add layered stereo audio generation",
+    "summary": "OpenAI is rolling out audio generation in ChatGPT and Codex, letting paid subscribers create layered stereo sound for videos, animations and games. Users describe a sound, such as gentle rain or a creaking door, and when it should start, then adjust volume or timing with a follow-up prompt. The feature requires \"Work\" mode in ChatGPT and isn't yet in \"Instant\" mode or the API, and usage limits apply. It can't produce songs, singing or lyrics, and voices are synthetic only, with no voice cloning.",
+    "why_it_matters": "If you make videos or social clips, you can add ambient sound and instrumental music on a paid plan. Usage limits apply, so test it before relying on it.",
+    "category": "New models",
+    "source_url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2026-12-25-chatgpt-and-codex-add-layered-stereo-audio-generation",
+    "edition_published": "2026-12-25T01:20:00+10:30"
+  },
+  {
+    "headline": "Palo Alto Networks buys Terra Security to counter AI attacks",
+    "summary": "Cybersecurity firm Palo Alto Networks said on Wednesday it will buy Israeli startup Terra Security for an undisclosed sum. The sum is undisclosed, though tech outlet Calcalist reported the price as US$550 million. Terra sells tools where AI agents and human testers simulate cyberattacks on networks and web apps to find flaws before criminals do. Palo Alto plans to fold the software into its product suite to counter increasingly AI-driven attacks.",
+    "why_it_matters": "If you run a website or online store, ask your IT provider whether its security testing now includes AI agents alongside human testers. Finding and fixing weak spots early is the point.",
+    "category": "Industry",
+    "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [],
+    "slug": "2026-12-25-palo-alto-networks-buys-terra-security-to-counter-ai-attacks",
+    "edition_published": "2026-12-25T01:20:00+10:30"
+  }
+]
