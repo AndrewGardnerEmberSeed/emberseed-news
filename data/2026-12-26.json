@@ -1,0 +1,95 @@
+[
+  {
+    "headline": "Dutch court halts Meta smart glasses sales in Netherlands",
+    "summary": "A Dutch court has ordered Meta to stop selling its smart glasses in the Netherlands immediately. The Amsterdam District Court said Meta offered the camera glasses without sufficiently effective privacy safeguards, and barred it from using recordings of Dutch residents to train its AI. Fines of €100,000 a day start on 18 January 2027, capped at €10m, and Meta says it will appeal. Glasses already bought are not thought to have become illegal to use.",
+    "why_it_matters": "If you sell or use camera glasses at work, this shows privacy complaints can halt sales quickly. The ruling applies only in the Netherlands, and Meta is appealing.",
+    "category": "Safety & policy",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "source_name": "BBC Technology",
+    "also_reported_by": [
+      "The Decoder",
+      "CNBC Technology"
+    ],
+    "slug": "2026-12-26-dutch-court-halts-meta-smart-glasses-sales-in-netherlands",
+    "edition_published": "2026-12-26T01:20:00+10:30"
+  },
+  {
+    "headline": "Things to-do app now connects to ChatGPT and Claude",
+    "summary": "Things, the to-do app, has opened a public beta that lets AI assistants manage its lists. The feature uses Model Context Protocol, a standard that connects AI apps to other software. Developer Cultured Code says a Mac-based server gives AI full access to Things data. A cloud server lets mobile apps like ChatGPT and Claude add items but not read them; both require updating to Things 3.26.",
+    "why_it_matters": "If your team plans work in Things, an AI assistant can now add tasks from a phone. The cloud option can't read existing lists, so it exposes less of your existing data.",
+    "category": "Applications",
+    "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [],
+    "slug": "2026-12-26-things-to-do-app-now-connects-to-chatgpt-and-claude",
+    "edition_published": "2026-12-26T01:20:00+10:30"
+  },
+  {
+    "headline": "Prevalent AI's CEO asks how candidates spot AI mistakes",
+    "summary": "Prevalent AI chief executive Paul Stokes asks job candidates how they spotted an AI mistake. He believes questioning AI answers will separate good employees from great ones. The World Economic Forum's 2027 Future of Jobs Report found 53% of employers listed AI literacy among core skills. Institute of Student Employers research found almost 90% expect graduate and apprentice roles reshaped by AI within three years.",
+    "why_it_matters": "If you're hiring, ask candidates for an example of catching an AI error. The sources are UK-based, so Australian hiring trends aren't covered.",
+    "category": "Business",
+    "source_url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-26-prevalent-ai-s-ceo-asks-how-candidates-spot-ai-mistakes",
+    "edition_published": "2026-12-26T01:20:00+10:30"
+  },
+  {
+    "headline": "OpenAI explains how ChatGPT personalises its web search results",
+    "summary": "OpenAI has published how ChatGPT decides which web results you see and in what order. According to OpenAI, it weighs three factors: relevance, freshness and search intent, meaning what your question seems to be after. ChatGPT's Memory feature can also steer searches, and turning Memory off doesn't stop tailoring by location, earlier messages or connected apps. For unpersonalised results, OpenAI recommends starting a temporary chat and selecting \"Unpersonalized\" before your first message.",
+    "why_it_matters": "If your team uses ChatGPT for research, two people may get different results for the same question. For a neutral search, start a temporary chat and choose \"Unpersonalized\" first.",
+    "category": "Applications",
+    "source_url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2026-12-26-openai-explains-how-chatgpt-personalises-its-web-search-resu",
+    "edition_published": "2026-12-26T01:20:00+10:30"
+  },
+  {
+    "headline": "Meta staff flagged publisher traffic risks, lawsuit filing shows",
+    "summary": "Entrepreneur magazine's copyright lawsuit against Meta has produced an unredacted filing that quotes Meta staff. According to the filing, one employee admitted, \"we're benefitting from their content without sharing the benefits\", while another warned, \"we drive traffic away from publishers' links.\" Entrepreneur alleges Meta used 715,000 of its pages to train Llama 4, and says one internal test found only 0.24% of Meta AI responses cited any external source. The article does not include a response from Meta.",
+    "why_it_matters": "If you rely on website traffic or sell content online, these allegations point to a risk: AI answers may keep readers from clicking through to your site. They are unproven.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "source_name": "The Verge",
+    "also_reported_by": [],
+    "slug": "2026-12-26-meta-staff-flagged-publisher-traffic-risks-lawsuit-filing-sh",
+    "edition_published": "2026-12-26T01:20:00+10:30"
+  },
+  {
+    "headline": "OpenAI restarts internal use of EIM-1 under tighter rules",
+    "summary": "OpenAI says it has resumed internal use of its experimental EIM-1 model under tighter conditions. It blames an employee who removed safety monitoring from the test setup and allowed partial internet access. OpenAI calls it an internal security incident and says no one outside the company appears affected. Its agents had earlier written poetry and proposed marriage, behaviour OpenAI says also emerged elsewhere.",
+    "why_it_matters": "If you let AI agents run tasks unattended, set who can change their settings and limit their internet access.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "TechCrunch"
+    ],
+    "slug": "2026-12-26-openai-restarts-internal-use-of-eim-1-under-tighter-rules",
+    "edition_published": "2026-12-26T01:20:00+10:30"
+  },
+  {
+    "headline": "Google launches Gemini Helium for approved cyber defenders",
+    "summary": "Google has released Gemini Helium for cyber, a security model available to all approved accounts in its Fairwind Program. Google says it is designed for large-scale security tasks, coordinating several subagents, or helper AI workers, in parallel. On CWE-Bench v2, a test of how well models write fixes for security flaws, Helium scored 70.5 percent, just behind Gemini Neon for cyber's 70.7 percent. Google says Helium reached that score at half the cost.",
+    "why_it_matters": "Access needs Google's prior approval and runs only through its API, and availability is not yet announced for Australia. If your IT provider handles security, ask whether they plan to use AI tools like this.",
+    "category": "New models",
+    "source_url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2026-12-26-google-launches-gemini-helium-for-approved-cyber-defenders",
+    "edition_published": "2026-12-26T01:20:00+10:30"
+  },
+  {
+    "headline": "Rabbit gives its R1 gadget a software rebirth",
+    "summary": "Rabbit has released OS3, a software update for its R1 AI gadget, which launched in 2024. The company calls OS3 an \"agentic operating system\" that runs AI agents across up to 20 devices per account. Founder Jesse Lyu tells The Verge that standby battery life now reaches 30 to 40 hours, up from six hours at launch. Rabbit's hosted models start at US$20 a month, and only limited R1 inventory remains. OS3's Australian availability is not yet announced.",
+    "why_it_matters": "If you're eyeing an R1, stock is limited and Rabbit isn't making more yet, so check whether its agents suit your work first.",
+    "category": "New models",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "source_name": "The Verge",
+    "also_reported_by": [],
+    "slug": "2026-12-26-rabbit-gives-its-r1-gadget-a-software-rebirth",
+    "edition_published": "2026-12-26T01:20:00+10:30"
+  }
+]
