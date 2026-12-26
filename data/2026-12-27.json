@@ -1,0 +1,90 @@
+[
+  {
+    "headline": "Google replaces Gemini Gems with Skills for all users",
+    "summary": "Google is replacing Gems, the custom bots inside its Gemini app, with a feature called Skills. Skills are open to every Gemini user, free or paid, and work in any chat. Personal accounts began switching in November 2026, with Workspace Business due in March 2027 and Workspace Education in June 2027. Existing Gems convert automatically unless deleted first, though Skills can't yet be shared or use Google Drive files, Wired reports.",
+    "why_it_matters": "If your team has saved Gems, test them as Skills before the automatic switch reaches Workspace Business in March 2027. Skills can't be shared with colleagues yet.",
+    "category": "Applications",
+    "source_url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+    "source_name": "Wired",
+    "also_reported_by": [],
+    "slug": "2026-12-27-google-replaces-gemini-gems-with-skills-for-all-users",
+    "edition_published": "2026-12-27T01:20:00+10:30"
+  },
+  {
+    "headline": "Apple and Google patch phones faster as AI finds flaws",
+    "summary": "Apple fixed 798 iOS vulnerabilities in 2026, up from 356 in 2025, WIRED reports. In June, Apple said it would release security-only patches when required, rather than waiting to bundle fixes into larger updates. Google's Android bulletins list 755 fixes this year, up from 555, and Chrome moved to two-week releases in September. Rapid7's Rik Ferguson warns attackers can find flaws just as fast, while XServus's Daniel Card notes that rushed patches can break things.",
+    "why_it_matters": "If your team uses iPhones or Android phones, install updates promptly and check patch notes for bugs already being exploited. Scammers and stolen passwords are a bigger risk, so turn on multi-factor authentication.",
+    "category": "Safety & policy",
+    "source_url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+    "source_name": "Wired",
+    "also_reported_by": [],
+    "slug": "2026-12-27-apple-and-google-patch-phones-faster-as-ai-finds-flaws",
+    "edition_published": "2026-12-27T01:20:00+10:30"
+  },
+  {
+    "headline": "Six-country YouGov poll finds AI distrust and demand for rules",
+    "summary": "A December YouGov poll across six European and North American countries found pessimism about AI outstripping optimism roughly two to one. Between 62% and 80% of respondents had little or no confidence that AI companies would build the technology responsibly. Slowing development while letting it continue was the most popular option, backed by 54% to 61% in each country. Australia was not among the countries polled.",
+    "why_it_matters": "If you use AI in customer chats or marketing, be upfront about it. The poll didn't cover Australia, so treat these results as a signal, not a local measure.",
+    "category": "Trends",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-27-six-country-yougov-poll-finds-ai-distrust-and-demand-for-rul",
+    "edition_published": "2026-12-27T01:20:00+10:30"
+  },
+  {
+    "headline": "Netflix AI contract splits German dubbing actors",
+    "summary": "German dubbing actors are divided over a new Netflix AI contract, which takes effect in January. Netflix must seek explicit consent before making an AI clone of a voice, and pay higher royalties if one is made. The deal gives actors no option to object to AI training on their recordings, which some say is not enough. Voice actor Matti Klemm alleges Netflix trained its AI on his voice without consent, and a German court will hear the case next month. Netflix says it cannot comment on a case that has not yet been heard.",
+    "why_it_matters": "If you commission voice work, check whether contracts need explicit consent before any AI copy of a voice is made, and what fees apply if one is.",
+    "category": "Gaming & entertainment",
+    "source_url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+    "source_name": "BBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-27-netflix-ai-contract-splits-german-dubbing-actors",
+    "edition_published": "2026-12-27T01:20:00+10:30"
+  },
+  {
+    "headline": "China vows countermeasures against US chip export law",
+    "summary": "Donald Trump said on 24 December he would sign new laws tightening chip export controls. Chip exports would face tighter licensing and location tracking, plus more curbs on chipmaking equipment. China's Commerce Ministry says the law \"seriously interferes with the sovereignty of other countries\" and promised \"resolute countermeasures\". Analyst Dan Ives says that in a worst case, 15–20% of Nvidia's chip sales could be affected.",
+    "why_it_matters": "If your business buys AI hardware, China and chipmaker ASML warn of supply disruption, so check delivery times. The BBC report doesn't say how the rules will apply to Australian firms, so ask your suppliers.",
+    "category": "Safety & policy",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "source_name": "BBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-27-china-vows-countermeasures-against-us-chip-export-law",
+    "edition_published": "2026-12-27T01:20:00+10:30"
+  },
+  {
+    "headline": "Tencent launches Hy4.1 Flash for office and computer tasks",
+    "summary": "Tencent has released Hy4.1 Flash, which it built for office work and computer use. Its model files are published on Hugging Face, and it accepts text and images with up to one million tokens of context, the text chunks AI firms bill by. On Tencent's own WorkIndex 2.0 office test, it trails DeepSeek V4.1-Flash-1214 narrowly, at about 5 US cents a task against nearly 40. OpenRouter lists it at US$0.07 per million input tokens, and Australian pricing is not yet announced.",
+    "why_it_matters": "If you pay per task for AI document or spreadsheet work, the price gap is worth testing, though these are Tencent's own figures.",
+    "category": "New models",
+    "source_url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2026-12-27-tencent-launches-hy4-1-flash-for-office-and-computer-tasks",
+    "edition_published": "2026-12-27T01:20:00+10:30"
+  },
+  {
+    "headline": "Alibaba's HappyShrimp 2.0 copies singing voices, accents included",
+    "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that copies singing voices from reference recordings. Alibaba says it captures accents and vocal technique, not just tone. Users can blend up to three recordings, such as one singer's melody with another's voice, and songs can run up to ten minutes. Outside China, the model is free to try at happyshrimp.ai with up to two reference recordings, and paid plans start at US$5 a month when billed monthly. Australian availability has not yet been announced.",
+    "why_it_matters": "If you make audio ads, videos or podcasts with AI music, the model's API terms require permission before using someone else's voice, song or lyrics.",
+    "category": "Gaming & entertainment",
+    "source_url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2026-12-27-alibaba-s-happyshrimp-2-0-copies-singing-voices-accents-incl",
+    "edition_published": "2026-12-27T01:20:00+10:30"
+  },
+  {
+    "headline": "AI safety staff keep leaving labs, warning about speed",
+    "summary": "At least 16 AI researchers and engineers have quit or been pushed out of leading tech labs since February. Many say AI is moving faster than safeguards can keep up, and TechCrunch's Rebecca Bellan dubs the trend \"pace-quitting\". Several now work on safety outside the labs, such as Joe Benton, who left Anthropic for independent evaluator METR in August. In an analysis piece, Bellan predicts the trend will continue into 2027.",
+    "why_it_matters": "If you use AI tools from OpenAI, Anthropic or Google, expect more debate over how quickly new models are released. Build flexibility into your AI plans in case launch timing or access changes.",
+    "category": "Safety & policy",
+    "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [],
+    "slug": "2026-12-27-ai-safety-staff-keep-leaving-labs-warning-about-speed",
+    "edition_published": "2026-12-27T01:20:00+10:30"
+  }
+]
