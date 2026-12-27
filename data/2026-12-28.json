@@ -1,0 +1,68 @@
+[
+  {
+    "headline": "Bunnings pushes ahead with facial recognition despite breach",
+    "summary": "Bunnings will switch on facial recognition in South Australian stores from February, with a national rollout from mid-2027. The hardware chain is going ahead despite a 9 December data breach that involved names and contact details of 70,000 customers. Bunnings says the cameras will check shoppers against a watchlist of offenders and delete non-matching images in under two seconds. The Office of the Australian Information Commissioner warns that biometric data cannot be readily changed if stolen.",
+    "why_it_matters": "If you hold customer details, the regulator advises collecting and keeping less, because stolen biometric data can't be readily changed.",
+    "category": "Safety & policy",
+    "source_url": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558",
+    "source_name": "ABC News",
+    "also_reported_by": [],
+    "slug": "2026-12-28-bunnings-pushes-ahead-with-facial-recognition-despite-breach",
+    "edition_published": "2026-12-28T01:20:00+10:30"
+  },
+  {
+    "headline": "Perth freeway AI cameras begin fining drivers after caution period",
+    "summary": "Two AI cameras on Perth's Mitchell Freeway have started issuing fines after a six-month caution period. The cameras, at Leederville and Stirling, caught 2,631 motorists in the first two weeks of December. Offences were mobile phone use (1,142), seatbelts (876) and speeding (613). Minister Jessica Stojkovski says the figures show the cameras matter, while Shadow Road Safety Minister Julie Freeman wants the Road Safety Commission to reassess whether fines change behaviour.",
+    "why_it_matters": "If your team drives Perth's Mitchell Freeway, the cameras are now fining. A phone offence carries a minimum $500 fine and three demerit points, which come off the licence.",
+    "category": "Safety & policy",
+    "source_url": "https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074",
+    "source_name": "ABC News",
+    "also_reported_by": [],
+    "slug": "2026-12-28-perth-freeway-ai-cameras-begin-fining-drivers-after-caution",
+    "edition_published": "2026-12-28T01:20:00+10:30"
+  },
+  {
+    "headline": "WSJ links North Korean crypto thefts to AI tools, scams",
+    "summary": "The Wall Street Journal reports that North Korean hackers compromised computers of at least five Binance workers. The FBI, which calls the operation FaceStealer, says it has led to more than US$400 million in stolen crypto. Hackers reportedly used AI tools from Google, Anthropic, OpenAI and xAI, plus social engineering, which means manipulating people. Binance told the WSJ it was aware of the breaches and addressed them at the time.",
+    "why_it_matters": "In one reported case, a video meeting led to a founder's computer being compromised. If your team takes calls from unfamiliar contacts, confirm the request through a known channel first.",
+    "category": "Safety & policy",
+    "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [],
+    "slug": "2026-12-28-wsj-links-north-korean-crypto-thefts-to-ai-tools-scams",
+    "edition_published": "2026-12-28T01:20:00+10:30"
+  },
+  {
+    "headline": "Eduardo Porter says trust is slowing business AI uptake",
+    "summary": "Guardian columnist Eduardo Porter argues businesses are slow to adopt AI despite rapid capability gains. US census surveys find just under a quarter of American firms use AI, and only 4% of AI-deploying businesses use it comprehensively. He points to trust, citing an OECD survey in which Americans are twice as concerned as excited about AI. This is opinion, drawing on OECD and US census data.",
+    "why_it_matters": "If AI is only handling minor jobs in your business, you're not alone. Verifying its output and protecting company data are the harder problems to plan for.",
+    "category": "Trends",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-28-eduardo-porter-says-trust-is-slowing-business-ai-uptake",
+    "edition_published": "2026-12-28T01:20:00+10:30"
+  },
+  {
+    "headline": "Anthropic's Claude now builds custom home-screen widgets in beta",
+    "summary": "Anthropic launched a beta feature in December that lets Claude build custom home-screen widgets on iOS and Android. In a hands-on Wired review, the writer built widgets for YouTube uploads and Golden State Warriors ticket deals. Builds are slow: one took about 30 minutes, and each widget links to only one app. Many sensitive apps are blocked, including Strava and MyFitnessPal. The feature needs a paid Claude plan, from US$20 a month, and Australian availability is not yet announced.",
+    "why_it_matters": "If your team uses Claude, each widget request eats into your usage limit, and the beta is paid-only. Check your plan before building several.",
+    "category": "Applications",
+    "source_url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+    "source_name": "Wired",
+    "also_reported_by": [],
+    "slug": "2026-12-28-anthropic-s-claude-now-builds-custom-home-screen-widgets-in",
+    "edition_published": "2026-12-28T01:20:00+10:30"
+  },
+  {
+    "headline": "Vercel's Andrew Imm prints AI-designed objects at home",
+    "summary": "Wired profiles Vercel software manager Andrew Imm, who uses AI agents and a 3D printer to make custom objects. He calls the approach \"vibe printing\". For his kid's kindergarten class, he had about 20 ghost keychains designed with ChatGPT's help and printed. Imm says AI models from OpenAI and Anthropic have improved at generating full 3D designs from text prompts, but only around 1 percent of US households owned a 3D printer, according to years-old estimates.",
+    "why_it_matters": "If you make or sell small physical items, AI design tools could speed up one-off products. Imm's first project likely cost more than buying online, so test costs before buying a printer.",
+    "category": "Trends",
+    "source_url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+    "source_name": "Wired",
+    "also_reported_by": [],
+    "slug": "2026-12-28-vercel-s-andrew-imm-prints-ai-designed-objects-at-home",
+    "edition_published": "2026-12-28T01:20:00+10:30"
+  }
+]
