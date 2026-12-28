@@ -1,0 +1,97 @@
+[
+  {
+    "headline": "Google to bar unapproved AI agents from Ad Manager",
+    "summary": "Google will require explicit permission for AI agents to access Ad Manager from January 2027, according to The Decoder. The change updates Google's Platform Program Policies and also covers Display & Video 360 and several other advertising platforms. Google says the rules protect its advertising ecosystem from malicious activity and keep its platforms secure, auditable and stable. Google Ads is not included, though its product liaison, Ginny Marvin, says it has no blanket ban on AI agents.",
+    "why_it_matters": "If you automate Google Ad Manager with a third-party AI tool or script, check it before January 2027. Google recommends its official APIs instead.",
+    "category": "Industry",
+    "source_url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2026-12-29-google-to-bar-unapproved-ai-agents-from-ad-manager",
+    "edition_published": "2026-12-29T01:20:00+10:30"
+  },
+  {
+    "headline": "Fake TikTok account used Cairns car yard's name",
+    "summary": "A fake TikTok account used Cairns car yard Downsy's Cars' name to advertise cars it didn't have. Owner Tony Downs says at least half of his 30 or 40 callers said they had paid deposits. 7.30 traced the same phone number to \"Gareth Drummond\", a non-existent British solicitor offering to clear demerit points for a fee. TikTok removed the accounts after 7.30 raised them, and Meta has not responded to requests for comment.",
+    "why_it_matters": "If your business has a logo or phone number online, search for copycat accounts regularly. Mr Downs's complaints left no record with TikTok, so keep your own log of every report you make.",
+    "category": "Safety & policy",
+    "source_url": "https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856",
+    "source_name": "ABC News",
+    "also_reported_by": [],
+    "slug": "2026-12-29-fake-tiktok-account-used-cairns-car-yard-s-name",
+    "edition_published": "2026-12-29T01:20:00+10:30"
+  },
+  {
+    "headline": "Engadget's reviewer splits chatbot tasks between Claude and ChatGPT",
+    "summary": "Engadget's Igor Bonifacic argues in an opinion piece that free accounts on Claude and ChatGPT are worth having, so you can switch between them by task. In his view, ChatGPT wins on image generation and voice chat, while Claude leads on coding and documents. Anthropic pledged in February to keep Claude ad-free, whereas ChatGPT's Free and Go users see ads. He rates OpenAI's personal agent, Dots, as more polished, and says OpenAI's Skydive computer-use agent is limited to its Pro tiers.",
+    "why_it_matters": "If your team uses free ChatGPT, expect ads unless you pay for Plus or turn them off, which means lower limits and fewer features. Use Claude for document and coding work, and ChatGPT for images and voice.",
+    "category": "Applications",
+    "source_url": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
+    "source_name": "Engadget",
+    "also_reported_by": [],
+    "slug": "2026-12-29-engadget-s-reviewer-splits-chatbot-tasks-between-claude-and",
+    "edition_published": "2026-12-29T01:20:00+10:30"
+  },
+  {
+    "headline": "Google restricts Gemini from helping break encryption",
+    "summary": "Google DeepMind has begun rolling out safeguards that stop its latest Gemini models, Carbon and Neon, from being used to break widely used cryptographic schemes. The company is also updating its usage policy to say so explicitly. It follows a 2 December advisory from US agencies, including the NSA, urging a faster move to post-quantum encryption. Google expects only a limited number of very specific requests to be affected, though it acknowledges Gemini may occasionally refuse legitimate ones.",
+    "why_it_matters": "If your team uses Gemini for security work, porting code to post-quantum encryption remains allowed. Expect the odd legitimate request to be refused, so keep a backup plan.",
+    "category": "Safety & policy",
+    "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "source_name": "Google DeepMind blog",
+    "also_reported_by": [
+      "The Decoder",
+      "TechCrunch"
+    ],
+    "slug": "2026-12-29-google-restricts-gemini-from-helping-break-encryption",
+    "edition_published": "2026-12-29T01:20:00+10:30"
+  },
+  {
+    "headline": "Trump lets AI chip export bill become law unsigned",
+    "summary": "President Donald Trump said on 27 December he won't sign the AI chip export bill, but won't veto it either. The bipartisan Export Controls Modernization Act of 2026 passed the House 331-0 and the Senate unanimously. It requires location verification on exported chips, tougher penalties, and bans sales of Nvidia's Blackwell chips to China. China's commerce ministry has threatened countermeasures, and Trump warned in a post that US farmers could be hurt.",
+    "why_it_matters": "This is a US law, and the reports don't say how it affects Australian buyers. If you rely on AI hardware or cloud services, watch for supply disruption from the US-China dispute.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+    "source_name": "The Guardian",
+    "also_reported_by": [
+      "CNBC Technology",
+      "TechCrunch",
+      "The Decoder"
+    ],
+    "slug": "2026-12-29-trump-lets-ai-chip-export-bill-become-law-unsigned",
+    "edition_published": "2026-12-29T01:20:00+10:30"
+  },
+  {
+    "headline": "Adalat AI tackles India's court backlog with admin tools",
+    "summary": "India's courts have more than 50 million pending cases, and Adalat AI now works in 12 states, covering almost 6,500 courtrooms. Co-founder Utkarsh Saxena told the BBC that this reach is more than 25% of India's judiciary. Its tools include speech-to-text transcription, and Saxena claims courts using them hear 33% more cases. India has no targeted AI law for courts yet, though the Supreme Court has issued draft regulations for public comment.",
+    "why_it_matters": "If your paperwork is slow and manual, start with routine tasks like transcription rather than decisions. Ask any AI vendor how it handles your confidential data before you sign.",
+    "category": "Applications",
+    "source_url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+    "source_name": "BBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-29-adalat-ai-tackles-india-s-court-backlog-with-admin-tools",
+    "edition_published": "2026-12-29T01:20:00+10:30"
+  },
+  {
+    "headline": "Ars Technica says AI reshaped security in 2026",
+    "summary": "Ars Technica's year-in-review argues that AI reshaped security in 2026, helping both defenders and attackers. Mozilla says its use of Anthropic's Mythos model found 271 Firefox security flaws over two months, with \"almost no false positives.\" Meta's Muse assistant had a zero-day flaw, found by researcher Patrick Wardle, which Meta has since mitigated. The article also says some AI security hype, including rumours of an RSA break, proved overstated.",
+    "why_it_matters": "If your staff use AI assistants with access to email or accounts, ask vendors how they've fixed flaws and what access they can limit.",
+    "category": "Trends",
+    "source_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "source_name": "Ars Technica",
+    "also_reported_by": [],
+    "slug": "2026-12-29-ars-technica-says-ai-reshaped-security-in-2026",
+    "edition_published": "2026-12-29T01:20:00+10:30"
+  },
+  {
+    "headline": "Samsung chip workers approve profit-linked bonus deal",
+    "summary": "Samsung Electronics union members have approved a deal reached after a strike threat over bonuses. Some memory-chip workers could receive special bonuses of US$400,000 or more as early as 2027, if their division meets profit targets. At SK Hynix, bonuses could exceed US$450,000 if annual operating profit reaches 250 trillion won. The Bank of Korea has warned the bonuses could add to inflation if wage gains spread beyond the chip sector.",
+    "why_it_matters": "If you pay skilled staff, linking bonuses to clear targets, as these deals do, ties payouts to measurable results.",
+    "category": "Business",
+    "source_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [],
+    "slug": "2026-12-29-samsung-chip-workers-approve-profit-linked-bonus-deal",
+    "edition_published": "2026-12-29T01:20:00+10:30"
+  }
+]
