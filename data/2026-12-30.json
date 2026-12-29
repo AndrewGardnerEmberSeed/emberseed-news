@@ -1,0 +1,81 @@
+[
+  {
+    "headline": "Anthropic removes hidden Claude Desktop device-scanning module",
+    "summary": "Anthropic has removed a hidden module from its Claude Desktop app that collected data about users' computers. Developer WildVariable01 found the \"Umber Finch\" module, which ran 153 system queries and built a 136-field report. Anthropic calls it a fraud prevention test that ran from 15 to 27 December on fewer than 10 percent of Free, Pro, Max and Ultra accounts. Anthropic says the test did not read chats, is deleting the data it gathered unless the law requires otherwise, and has apologised.",
+    "why_it_matters": "If your team uses Claude Desktop, update it to remove the leftover code. A personal Claude account used on a work device could also have been included in the test.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "The Decoder"
+    ],
+    "slug": "2026-12-30-anthropic-removes-hidden-claude-desktop-device-scanning-modu",
+    "edition_published": "2026-12-30T01:20:00+10:30"
+  },
+  {
+    "headline": "Reed boss warns AI is cutting UK entry-level jobs",
+    "summary": "James Reed, chief executive of recruiter Reed, says AI is affecting more occupations than expected. Reed's graduate job ads fell from 180,000 to 40,000 over four years, a near 80% drop. Computer programming and data entry are hit hardest, though some employers are still hiring. Speaking to the BBC's Today programme, Reed warned that cost-cutting could cost more jobs and said the shift is more likely than not to accelerate. He also cites higher taxes as a second pressure on the market.",
+    "why_it_matters": "If you're thinking about junior hires, this UK data suggests entry-level roles are shrinking first. Map which tasks AI can already handle before you recruit.",
+    "category": "Business",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-30-reed-boss-warns-ai-is-cutting-uk-entry-level-jobs",
+    "edition_published": "2026-12-30T01:20:00+10:30"
+  },
+  {
+    "headline": "OpenAI puts revenue ahead of user growth before listing",
+    "summary": "OpenAI is putting revenue ahead of user numbers as it heads towards a stock market listing. In a note seen by the Financial Times, President Greg Brockman told staff that total revenue is now the most important metric. Sources told the Financial Times the company still plans to go public in the first half of 2027. They say it is counting on specialised models, advertising, its own chips and cloud partners.",
+    "why_it_matters": "If your team relies on OpenAI tools, expect a push towards revenue, including advertising. Review pricing and contract terms regularly.",
+    "category": "Industry",
+    "source_url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2026-12-30-openai-puts-revenue-ahead-of-user-growth-before-listing",
+    "edition_published": "2026-12-30T01:20:00+10:30"
+  },
+  {
+    "headline": "Victorian nut grower tests CropNexus AI for irrigation",
+    "summary": "Victorian walnut and hazelnut grower Chris Dikkenberg uses an AI agent to guide irrigation of his trees. Sensors on four trees measure changes too small to see, and the AI reports on past watering choices. The three-year trial, funded by Agriculture Victoria and the West Gippsland Catchment Management Authority, runs on a 120-acre property near Cowwarr. Farmers buy the sensor hardware outright and pay an annual subscription for the AI agronomist and human interpretation services.",
+    "why_it_matters": "If you're weighing up AI tools, the growers' lesson is that AI is only as good as its data. Ask whether you own the hardware outright and what the annual subscription covers.",
+    "category": "Business",
+    "source_url": "https://www.abc.net.au/news/rural/2026-12-29/irrigators-hope-artificial-intelligence-big-water-saver/107434676",
+    "source_name": "ABC News",
+    "also_reported_by": [],
+    "slug": "2026-12-30-victorian-nut-grower-tests-cropnexus-ai-for-irrigation",
+    "edition_published": "2026-12-30T01:20:00+10:30"
+  },
+  {
+    "headline": "Sony's PlayStation privacy policy now covers AI training",
+    "summary": "Sony's updated PlayStation privacy policy allows it to use personal data to train AI models. Users were emailed on 26 December, although the changes took effect from 29 September 2026. The Verge says archived policy versions show the AI wording appeared in September. The notification says no action is needed, and The Verge reports Sony has not offered a clear opt-out. The Verge has asked Sony about opt-outs and is awaiting a reply; Australian users are not mentioned.",
+    "why_it_matters": "If you or your team use PlayStation accounts, weigh what you share, since no clear opt-out has been confirmed.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "source_name": "The Verge",
+    "also_reported_by": [],
+    "slug": "2026-12-30-sony-s-playstation-privacy-policy-now-covers-ai-training",
+    "edition_published": "2026-12-30T01:20:00+10:30"
+  },
+  {
+    "headline": "Spotting bot-written reviews before you buy",
+    "summary": "UNSW marketing professor Nitika Garg argues in The Conversation that chatbot-written reviews are hard to spot by reading alone. A 2024 Yale study found people judged AI-written Yelp reviews as human-written 62% of the time, against 53% for real ones. Her tips include checking reviewer profiles and comparing other sources, and she notes the ACCC flags sudden bursts of glowing reviews. Amazon launched a lawsuit against a fake review broker in 2025.",
+    "why_it_matters": "If you buy supplies or stock online, treat star ratings as one clue, not proof. A \"verified purchase\" tag shows a transaction, not an honest opinion, so check a second source before big purchases.",
+    "category": "Safety & policy",
+    "source_url": "https://theconversation.com/bots-are-writing-5-star-reviews-heres-how-to-spot-the-fakes-297637",
+    "source_name": "The Conversation",
+    "also_reported_by": [],
+    "slug": "2026-12-30-spotting-bot-written-reviews-before-you-buy",
+    "edition_published": "2026-12-30T01:20:00+10:30"
+  },
+  {
+    "headline": "Sydney academics forecast AI's 2027 shift to cost and accountability",
+    "summary": "Two University of Sydney academics predict in The Conversation that AI in 2027 will hinge on cost, checking and accountability. Citing their 2027 Skills Horizon report, they say mentions of AI in eight major business publications rose 774% from 2021 to mid-2026. They also cite a 2026 report finding close to half of workers spent more time reviewing AI's work than in 2025. Their advice is to start with useful, permitted uses and give AI agents only the access they need.",
+    "why_it_matters": "If your team uses AI, budget time for someone to check its output, and set clear limits on what each tool can access.",
+    "category": "Trends",
+    "source_url": "https://theconversation.com/ai-reached-new-heights-last-year-here-are-4-expert-predictions-for-what-will-happen-in-2027-297501",
+    "source_name": "The Conversation",
+    "also_reported_by": [],
+    "slug": "2026-12-30-sydney-academics-forecast-ai-s-2027-shift-to-cost-and-accoun",
+    "edition_published": "2026-12-30T01:20:00+10:30"
+  }
+]
