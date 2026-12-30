@@ -1,0 +1,106 @@
+[
+  {
+    "headline": "Google says hackers copied code from Gemini 4 models",
+    "summary": "Google says hackers copied code from its Gemini 4 Hydrogen and Carbon models on 24 and 25 December. Google says the attacker exploited a vulnerability involving an employee credential to reach a cloud testing environment, and its security teams have since blocked that access. Google reports no signs of unauthorised access to customer, user or training data, but hasn't said how much code was taken. Google is working with law enforcement, and the Financial Times reports the FBI is investigating.",
+    "why_it_matters": "Google says this attack involved a vulnerability and an employee credential. If your team uses cloud tools, it's a good prompt to switch on two-step verification for work accounts.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "Engadget",
+      "The Guardian",
+      "BBC Technology",
+      "CNBC Technology",
+      "The Decoder",
+      "ABC News",
+      "iTnews"
+    ],
+    "slug": "2026-12-31-google-says-hackers-copied-code-from-gemini-4-models",
+    "edition_published": "2026-12-31T01:20:00+10:30"
+  },
+  {
+    "headline": "Tasmanian farmers put AI to work on berries and bills",
+    "summary": "Tasmanian farmers are using AI to track berry crops, order supplies and check power bills. Berry grower Richard Winspear uses a camera and an AI platform called Barbara to plan picking and packaging. Will Bignell, who farms 3,000 hectares near Bothwell, estimates AI models run 18 hours a day on his operation. Farmers say the tools still cannot replace the country's shortage of agronomists.",
+    "why_it_matters": "If power bills or rosters eat your time, AI working from your own records can spot likely tariff errors. Check its answers first, as one Tasmanian farmer learned early on.",
+    "category": "Business",
+    "source_url": "https://www.abc.net.au/news/2026-12-30/tasmanian-farmers-using-ai-to-save-money-time/107543648",
+    "source_name": "ABC News",
+    "also_reported_by": [],
+    "slug": "2026-12-31-tasmanian-farmers-put-ai-to-work-on-berries-and-bills",
+    "edition_published": "2026-12-31T01:20:00+10:30"
+  },
+  {
+    "headline": "Altman, Zuckerberg, Musk and Amodei to testify on AI safety",
+    "summary": "Five AI chief executives will testify before a US House committee on 9 February about AI safety. Frank Pallone, incoming chair of the House Energy and Commerce Committee, announced the hearing, which includes Sam Altman of OpenAI, Mark Zuckerberg of Meta, Sundar Pichai of Google, Dario Amodei of Anthropic and Elon Musk of SpaceX and xAI. Lawmakers have proposed independent safety audits of advanced models and safeguards against AI-enabled cyber-attacks. It is one of the first major hearings of the new Democratic-controlled Congress, and Pallone says Americans want clear, enforceable AI rules.",
+    "why_it_matters": "This is a US hearing, so it sets no Australian rules. If your team uses tools from OpenAI, Meta, Google or Anthropic, watch for any safety or cybersecurity changes they announce.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+    "source_name": "The Guardian",
+    "also_reported_by": [
+      "Engadget",
+      "Fast Company",
+      "CNBC Technology"
+    ],
+    "slug": "2026-12-31-altman-zuckerberg-musk-and-amodei-to-testify-on-ai-safety",
+    "edition_published": "2026-12-31T01:20:00+10:30"
+  },
+  {
+    "headline": "Australian creatives push back on government AI copyright plans",
+    "summary": "Creative industries are pushing back on planned AI copyright changes after an invite-only briefing by Attorney-General Michelle Rowland in mid-December. The government's plan includes easier enforcement for rights holders and a ban on training AI models on pirated content. A proposed regulator would be able to impose penalties of tens of millions of dollars, or a percentage of revenue. The Australian Guild of Screen Composers has urged the government not to rush, and a broader AI reform package is expected in early 2027.",
+    "why_it_matters": "If you rely on creative work such as music, photos or video, AI copyright rules are still being drafted. A package is expected in early 2027, so watch it closely before changing your suppliers or contracts.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-31-australian-creatives-push-back-on-government-ai-copyright-pl",
+    "edition_published": "2026-12-31T01:20:00+10:30"
+  },
+  {
+    "headline": "Meta's AI chief apologises for private remarks about humans",
+    "summary": "Meta's chief AI officer Alexandr Wang has apologised after the New York Times published private remarks about humans and AI. In a recording obtained by the paper, he said AI \"is definitely going to be better at building businesses than humans.\" Wang says the excerpts were \"clearly taken out of context,\" and venture capitalist Neil Mehta says he deliberately challenged Wang to be provocative. The tone differs from Mark Zuckerberg's public framing of AI as a way to help everyone reach their potential.",
+    "why_it_matters": "If your team is worried that AI will replace their jobs, expect questions after stories like this. Be ready to explain how AI will change their roles.",
+    "category": "Industry",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "TechCrunch",
+      "Engadget",
+      "The Decoder"
+    ],
+    "slug": "2026-12-31-meta-s-ai-chief-apologises-for-private-remarks-about-humans",
+    "edition_published": "2026-12-31T01:20:00+10:30"
+  },
+  {
+    "headline": "Google removes Camera Coach from Pixel 10 and 11",
+    "summary": "Google says it will remove Camera Coach, its AI photo-tips feature, from Pixel 10 and Pixel 11 phones on 31 January 2027. The camera-button feature analyses the lens view and offers on-screen tips, such as switching angles or removing distracting objects, and existing photos stay untouched. Google told Android Authority the feature saw \"limited use,\" and it is the second Pixel 10 AI feature pulled after Daily Hub.",
+    "why_it_matters": "If your team uses Pixel phones for product or social photos, don't build a workflow around Camera Coach. Your existing photos and videos are not affected.",
+    "category": "Applications",
+    "source_url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "source_name": "The Verge",
+    "also_reported_by": [],
+    "slug": "2026-12-31-google-removes-camera-coach-from-pixel-10-and-11",
+    "edition_published": "2026-12-31T01:20:00+10:30"
+  },
+  {
+    "headline": "Oxford AI tool spots heart inflammation in routine scans",
+    "summary": "Researchers at the University of Oxford have built an AI tool that spots hidden heart inflammation in routine scans. It reads standard non-contrast CT heart scans, sparing patients contrast dye and extra radiation. In a study of more than 19,000 patients followed for about seven years, its inflammation score predicted cardiovascular risk independently of calcium. More than half of major events occurred in people with mild or no coronary calcification.",
+    "why_it_matters": "This is still research, and no Australian rollout has been announced, so keep your usual heart checks and talk to your GP about your risk.",
+    "category": "Applications",
+    "source_url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2026-12-31-oxford-ai-tool-spots-heart-inflammation-in-routine-scans",
+    "edition_published": "2026-12-31T01:20:00+10:30"
+  },
+  {
+    "headline": "AI usage jumps 89% while token spending stays flat",
+    "summary": "Investors and analysts writing for TechCrunch expect AI usage to keep outpacing AI revenue in 2027. Token consumption, the chunks of text AI firms bill by, rose 89% since the summer, yet total token spending stayed flat. JPMorgan analysts cite a November HFS and Rackspace report in which only 21% of senior decision-makers reported revenue growth from AI. Several investors predict cheaper open-weight models, which firms can run themselves, will pressure sales of premium closed models.",
+    "why_it_matters": "If you pay for AI tools by usage, check whether a cheaper model covers your routine tasks before you renew premium plans.",
+    "category": "Trends",
+    "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [],
+    "slug": "2026-12-31-ai-usage-jumps-89-while-token-spending-stays-flat",
+    "edition_published": "2026-12-31T01:20:00+10:30"
+  }
+]
