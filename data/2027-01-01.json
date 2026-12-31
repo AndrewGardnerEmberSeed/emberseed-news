@@ -1,0 +1,94 @@
+[
+  {
+    "headline": "SpaceX reportedly trained Grok on Claude's answers",
+    "summary": "SpaceX reportedly spent more than a year using Anthropic's models to improve its Grok chatbot, The New York Times reports. The Times says staff uploaded Claude's answers straight into Grok. SpaceX reportedly halted one project after collecting 100,000 coding examples, short of a planned 1 million. Anthropic has not publicly commented, and its terms bar training competing systems without permission.",
+    "why_it_matters": "If your business buys AI tools, read the vendor's terms before reusing its outputs to build or train rival tools. The Times reports Anthropic repeatedly cut off SpaceX's access to Claude and secured the right to audit its use.",
+    "category": "Industry",
+    "source_url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+    "source_name": "Engadget",
+    "also_reported_by": [
+      "The Decoder"
+    ],
+    "slug": "2027-01-01-spacex-reportedly-trained-grok-on-claude-s-answers",
+    "edition_published": "2027-01-01T01:20:00+10:30"
+  },
+  {
+    "headline": "Claude's office suite blurs AI and human work, columnist says",
+    "summary": "Anthropic's Claude now has an office suite with docs, sheets and slides, reached from its library tab. Users can turn a chat into a document, or a document into slides, with a prompt. After a week of testing, Verge columnist Allison Johnson, writing in an opinion piece, could not tell which ideas were hers and which were Claude's. She warns that AI-built slide decks can look confident while saying very little.",
+    "why_it_matters": "If your team uses Claude for documents or slides, agree on how AI-drafted material is checked and labelled before it goes to clients or meetings.",
+    "category": "Applications",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "source_name": "The Verge",
+    "also_reported_by": [],
+    "slug": "2027-01-01-claude-s-office-suite-blurs-ai-and-human-work-columnist-says",
+    "edition_published": "2027-01-01T01:20:00+10:30"
+  },
+  {
+    "headline": "Woolworths puts cyber-attack losses at A$1bn",
+    "summary": "Woolworths says cyber-attacks cost it A$1bn in losses in December, with the worst hit in the week before Christmas. The retailer shut its online shopping after a database holding 14 million customers' details was breached. Core systems are expected to be operational by the end of January, with the broader environment fully restored in Q3, which runs to early April. The ABC reported that data from 10 million customers has been offered for sale on the dark web, hidden corners of the internet where stolen data is traded.",
+    "why_it_matters": "If you store customers' names, addresses or birthdates, check who can access them and test your backups. Woolworths' online shopping is expected back before the end of January.",
+    "category": "Safety & policy",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "source_name": "BBC Technology",
+    "also_reported_by": [
+      "iTnews"
+    ],
+    "slug": "2027-01-01-woolworths-puts-cyber-attack-losses-at-a-1bn",
+    "edition_published": "2027-01-01T01:20:00+10:30"
+  },
+  {
+    "headline": "Abridge extends AI scribes to hospital nurses",
+    "summary": "Abridge, which makes AI scribes that draft medical notes from recorded conversations, has made its nursing version available to all of its more than 250 health system clients. Researchers estimate that nurses using it for at least 60 percent of charting could save about 21 minutes per 12-hour shift. The writer, a nursing professor, argues in The Conversation that AI scribes can record things nobody said and raise unresolved consent questions. Only a handful of US health systems use them with nurses, most still piloting, and the nursing version is not yet announced for Australia.",
+    "why_it_matters": "If you run a clinic or care service weighing AI scribes, ask vendors when recording starts, who can access it and how long it's kept. The nursing version is US-only so far.",
+    "category": "Applications",
+    "source_url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+    "source_name": "Wired",
+    "also_reported_by": [],
+    "slug": "2027-01-01-abridge-extends-ai-scribes-to-hospital-nurses",
+    "edition_published": "2027-01-01T01:20:00+10:30"
+  },
+  {
+    "headline": "Microsoft's Suleyman predicts medical gains and control risks in 2027",
+    "summary": "Microsoft AI chief executive Mustafa Suleyman predicts 2027 will bring both medical leaps and a serious loss-of-control incident. Citing his team's own research, he says a large language model correctly diagnosed 80% of past emergency-department cases, against 47% for general physicians. He also expects swarms of advanced AI agents running on fleets of laptops, rather than datacentres, could be used for cyber-attacks by July. He urges regulation, a coordinated slowdown and closer cooperation with China on AI safety.",
+    "why_it_matters": "If you run a small business, his forecast of cheaper AI-enabled cyber-attacks is a reason to review passwords, backups and staff scam checks.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2027-01-01-microsoft-s-suleyman-predicts-medical-gains-and-control-risk",
+    "edition_published": "2027-01-01T01:20:00+10:30"
+  },
+  {
+    "headline": "AI agent memories are widening what chatbots know about you",
+    "summary": "Wired reports that AI agents can now combine data from every service people connect to them. Memory features store profile details about users and the people in their lives. OpenAI says advertisers never see ChatGPT conversations or memories, though memories can help select ads when personalised advertising is on. Users can turn memories off or edit them in settings. One study found agents picked pricier options for people deemed wealthier, even when asked for cheaper ones.",
+    "why_it_matters": "If you connect an AI chatbot to email or files, review its memory settings first. The people writing to you may not know an AI is reading their messages.",
+    "category": "Safety & policy",
+    "source_url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+    "source_name": "Wired",
+    "also_reported_by": [],
+    "slug": "2027-01-01-ai-agent-memories-are-widening-what-chatbots-know-about-you",
+    "edition_published": "2027-01-01T01:20:00+10:30"
+  },
+  {
+    "headline": "Gmail setting can reduce Google Workspace AI pop-ups",
+    "summary": "TechCrunch's Amanda Silberling shows how to remove the Gemini pop-up that invites users to write with it in Google Docs. Rather than disabling features one by one, she points to a \"smart features\" setting in Gmail. For finer control, the free Chrome extension Bye Bye Gemini hides AI elements in Search, Gmail, YouTube and Docs. The paid pro version lets users toggle specific features, and Silberling notes Google keeps testing new ones.",
+    "why_it_matters": "If your team uses Google Workspace, check Gmail's smart features setting first; the article says it covers other Google apps too.",
+    "category": "Applications",
+    "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [],
+    "slug": "2027-01-01-gmail-setting-can-reduce-google-workspace-ai-pop-ups",
+    "edition_published": "2027-01-01T01:20:00+10:30"
+  },
+  {
+    "headline": "Alibaba launches Qwen-Image-3.5 for multi-step image edits",
+    "summary": "Alibaba has launched Qwen-Image-3.5, an image generation and editing model, which its Qwen team says keeps pixel-level precision across more than 100 successive edits. International API customers pay US$0.012 per 1K image and US$0.024 per 2K image, which The Decoder reports is up to 60 percent cheaper than Qwen-Image-3.0. The model is available through QwenCloud and Alibaba Cloud Model Studio, but Alibaba hasn't released the weights for running it locally. The announcement includes no independent benchmarks, and Australian pricing is not yet announced.",
+    "why_it_matters": "If you make product or marketing images from reference photos, budget for the reference fee rising from US$0.003 to US$0.008 per image.",
+    "category": "New models",
+    "source_url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2027-01-01-alibaba-launches-qwen-image-3-5-for-multi-step-image-edits",
+    "edition_published": "2027-01-01T01:20:00+10:30"
+  }
+]
