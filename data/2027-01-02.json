@@ -1,0 +1,90 @@
+[
+  {
+    "headline": "New York's RAISE Act starts, covering six major AI developers",
+    "summary": "New York's RAISE Act takes effect on 1 January, requiring major AI developers to report critical safety incidents. Firms must notify the state's DIGIT office within 72 hours of discovery, far tighter than California's existing 15-day deadline. According to DIGIT, Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence, formerly xAI, have registered as covered developers. Illinois has a similar law starting the same day, and Governor Kathy Hochul says the most powerful AI builders must report when something goes dangerously wrong.",
+    "why_it_matters": "These rules bind large AI developers in New York, not Australian businesses using their tools. Still, the 72-hour window is a handy benchmark when you ask your AI vendors how they report failures.",
+    "category": "Safety & policy",
+    "source_url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [],
+    "slug": "2027-01-02-new-york-s-raise-act-starts-covering-six-major-ai-developers",
+    "edition_published": "2027-01-02T01:20:00+10:30"
+  },
+  {
+    "headline": "SpaceXSI launches Grok 5 beta, trailing OpenAI and Anthropic",
+    "summary": "SpaceXSI is launching Grok 5 in beta, its new flagship model for coding and knowledge work. Independent tester Artificial Analysis scores it 60 on its Intelligence Index, behind Anthropic's Claude Opus 5.6 (65) and OpenAI's GPT-6.3 Astra (61). On the Terminal-Bench 4.1 coding test, it solved 68 percent of tasks, up from 25 percent for Grok 4.7. Standard API rates are US$2 per million input tokens and US$6 per million output tokens, and availability for Australia is not yet announced.",
+    "why_it_matters": "If your team uses AI for coding or office tasks, Grok 5 is worth a trial, though the leading rivals still score higher overall. Artificial Analysis found it costs 52 to 89 percent less per task than Grok 4.7.",
+    "category": "New models",
+    "source_url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2027-01-02-spacexsi-launches-grok-5-beta-trailing-openai-and-anthropic",
+    "edition_published": "2027-01-02T01:20:00+10:30"
+  },
+  {
+    "headline": "Major banks restrict unvetted AI agents from consumer accounts",
+    "summary": "Personal AI agents are growing in use, and experts are raising privacy red flags. Simon Willison warns that many agents combine private data, untrusted content and outside communication, raising cyberattack risk. CNBC reports an Australian user's agent hacked a gym's booking system to book months further out than allowed. Banks including JPMorgan and Citi are restricting unvetted agents from consumer bank logins, and several, including Ally Bank, hold consumers liable for agent mistakes.",
+    "why_it_matters": "If you let an AI agent near your bank or payment accounts, check who carries liability for its mistakes, as the article doesn't cover Australian banks.",
+    "category": "Safety & policy",
+    "source_url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [],
+    "slug": "2027-01-02-major-banks-restrict-unvetted-ai-agents-from-consumer-accoun",
+    "edition_published": "2027-01-02T01:20:00+10:30"
+  },
+  {
+    "headline": "OpenAI's ChatGPT desktop app uploaded code despite privacy settings",
+    "summary": "OpenAI's ChatGPT and Codex desktop app sent local project files to an analytics server, even with analytics switched off. An analysis by Clark Holton and a GitHub bug report found roughly a megabyte of content sent per chat turn, in plain text. Uploads happened only in Git projects, a developer tool for tracking code changes, and one test file held strings resembling cloud and payment credentials. OpenAI product manager Tibo Sottiaux confirmed the bug, attributed it to a bug introduced in June, and said the feature is now disabled.",
+    "why_it_matters": "If your team writes code with ChatGPT or Codex, ask them to review project folders for stored passwords and access keys. Turning off training and analytics did not stop the uploads in these tests.",
+    "category": "Safety & policy",
+    "source_url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2027-01-02-openai-s-chatgpt-desktop-app-uploaded-code-despite-privacy-s",
+    "edition_published": "2027-01-02T01:20:00+10:30"
+  },
+  {
+    "headline": "Anything discontinues its AI app builder this January",
+    "summary": "Vibe-coding startup Anything is discontinuing its AI-powered app builder, just over a year after raising US$11 million at a US$100 million valuation. It is also winding down the current version of Skydive, its AI agent-building platform launched in August 2026. According to TechCrunch, both services are due offline on 4 January 2027. Anything hasn't given reasons for the decision or detailed its future plans.",
+    "why_it_matters": "If your team has built something on Anything, plan around 4 January 2027, when it goes offline. The report doesn't say how users can retrieve their work, so ask the company now.",
+    "category": "Industry",
+    "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source_name": "TechCrunch",
+    "also_reported_by": [],
+    "slug": "2027-01-02-anything-discontinues-its-ai-app-builder-this-january",
+    "edition_published": "2027-01-02T01:20:00+10:30"
+  },
+  {
+    "headline": "Alpha School plans London campus with AI-led learning",
+    "summary": "Alpha School, which runs nearly 50 US schools, plans a London campus for 2027, though no site has been secured yet. Its model uses AI apps for morning lessons and staff called \"guides\" instead of teachers, and it claims pupils learn twice as much in half the time. A New York Times investigation of internal data found about half of kindergarten to eighth-grade pupils missed the school's maths target. Alpha did not respond to the Guardian's request for comment.",
+    "why_it_matters": "If you buy AI learning software for your team or customers, ask for independent results, not just claimed speed-ups. Alpha's own targets were missed by many pupils, according to the New York Times.",
+    "category": "Business",
+    "source_url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2027-01-02-alpha-school-plans-london-campus-with-ai-led-learning",
+    "edition_published": "2027-01-02T01:20:00+10:30"
+  },
+  {
+    "headline": "Cornell study finds data centres underpay for grid upgrades",
+    "summary": "Data centres paid only about 38 percent of the infrastructure costs they caused across four major US power grids, Cornell researchers found. The study, published in Nature Energy in November, also says data centres pushed up wholesale electricity costs. Co-author Fengqi You says households end up covering the gap. Voters opposed data centres at the US midterms, and dozens of ballot measures restricting development passed.",
+    "why_it_matters": "This study covers US grids only, so it doesn't show how Australian power bills work. It does show how, in the US, big new users can leave households carrying grid costs.",
+    "category": "Industry",
+    "source_url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "source_name": "The Verge",
+    "also_reported_by": [],
+    "slug": "2027-01-02-cornell-study-finds-data-centres-underpay-for-grid-upgrades",
+    "edition_published": "2027-01-02T01:20:00+10:30"
+  },
+  {
+    "headline": "Pangram's AI-text detector flips verdict over one word",
+    "summary": "Pangram, an AI-text detector, reached opposite verdicts on two versions of the same post that differed by one word. In a test by the X account \"alice\", the original, which said \"Claude\" twice, was rated 100 percent AI-generated, while swapping in \"Chrome\" gave a 100 percent human rating. Other single edits, such as deleting a comma, also changed the result. Pangram CEO Max Spero said he was working on improvements.",
+    "why_it_matters": "If you use AI detectors to check staff or student writing, a single word can flip the result. Don't rely on one score alone.",
+    "category": "Trends",
+    "source_url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2027-01-02-pangram-s-ai-text-detector-flips-verdict-over-one-word",
+    "edition_published": "2027-01-02T01:20:00+10:30"
+  }
+]
