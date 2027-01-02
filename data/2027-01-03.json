@@ -1,0 +1,96 @@
+[
+  {
+    "headline": "Anthropic says Claude chat data reached fraud vendor Sift",
+    "summary": "Anthropic says it unintentionally sent Claude chat titles to Sift, a fraud-detection vendor, from June 2024 to December 2026. Mobile location data may also have reached Sift between September 2025 and July 2026, for users who had granted the app location access. Anthropic says Sift assured it that chat titles aren't used for training, and Anthropic is working with Sift to delete the data. The company has not said how many users were affected.",
+    "why_it_matters": "If your team uses Claude, update the mobile app to version 1.260709 or later, and restart the desktop app. Chat titles can quote prompts word-for-word, so keep customer details out of prompts.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "Engadget"
+    ],
+    "slug": "2027-01-03-anthropic-says-claude-chat-data-reached-fraud-vendor-sift",
+    "edition_published": "2027-01-03T01:20:00+10:30"
+  },
+  {
+    "headline": "Plaud discloses breach exposing some customers' AI recordings",
+    "summary": "AI recorder maker Plaud says an unauthorised party accessed some customers' recordings, transcriptions and AI summaries. The company discovered the cybersecurity incident on 15 December, and says it affected a limited portion of its cloud storage on Amazon Web Services. Plaud says it has emailed affected customers, shut down the access and found no evidence of misuse, but it has not said how many people were affected. Affected personal and team workspaces will receive 90 days of free membership.",
+    "why_it_matters": "If you use a Plaud device, watch for the company's email, as the list of affected files isn't out yet. Meeting recordings can hold sensitive business talk, so check what your team has captured.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "source_name": "The Verge",
+    "also_reported_by": [
+      "Engadget"
+    ],
+    "slug": "2027-01-03-plaud-discloses-breach-exposing-some-customers-ai-recordings",
+    "edition_published": "2027-01-03T01:20:00+10:30"
+  },
+  {
+    "headline": "China's draft AI law lets Beijing shut down runaway models",
+    "summary": "China has proposed a draft national AI law that would let Beijing shut down systems that escape control or cause major incidents. The 81-article draft covers extreme risks such as AI models escaping human control, spreading biological and nuclear weapons, and autonomous cyber-attacks. Rather than mandatory independent testing, it relies on companies' self-assessment of their safeguards, the Guardian reports. Public comments close on 29 January, and the law appears likely to pass in 2027.",
+    "why_it_matters": "The draft applies to AI provided or used in China, so it doesn't directly reach Australian businesses. If you use AI services provided from China, watch for changes once it passes.",
+    "category": "Safety & policy",
+    "source_url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+    "source_name": "The Guardian",
+    "also_reported_by": [
+      "The Decoder"
+    ],
+    "slug": "2027-01-03-china-s-draft-ai-law-lets-beijing-shut-down-runaway-models",
+    "edition_published": "2027-01-03T01:20:00+10:30"
+  },
+  {
+    "headline": "Some AI startups now hire industry experts over coders",
+    "summary": "CNBC reports that some AI startups now prize industry experience over engineering credentials. London-based AI event platform Darcy is hiring event producers, and its chief executive says the software needs experienced planners to teach it. Titles such as AI deployment strategist are appearing, with employers seeking consulting or customer-facing experience rather than coding. At DoorDash, general manager Lauren Zanedis built the AI billing product Pyx on Anthropic's Claude without a software engineering background.",
+    "why_it_matters": "If you're planning an AI project, your most useful hire may be someone who already knows your operations. Start with one process your team knows well, then rebuild it with AI.",
+    "category": "Business",
+    "source_url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+    "source_name": "CNBC Technology",
+    "also_reported_by": [],
+    "slug": "2027-01-03-some-ai-startups-now-hire-industry-experts-over-coders",
+    "edition_published": "2027-01-03T01:20:00+10:30"
+  },
+  {
+    "headline": "Back Market and Swappa see used device sales surge",
+    "summary": "Marketplaces for used and refurbished electronics grew sharply in 2026 as new device prices climbed, according to The Guardian. Back Market says US sales of refurbished MacBooks rose 37% a week after Apple raised laptop prices in June. Swappa, a US secondhand marketplace, reported new buyers up 40% in November compared with a year earlier. The Guardian links the price rises to AI datacentres buying up memory chips. Counterpoint predicts refurbished-part smartphone shipments will more than double, from about 20m units in 2026 to over 50m in 2027.",
+    "why_it_matters": "If your team replaces laptops or phones, compare warranty-backed refurbished models with new ones, since new prices are climbing. The figures are mostly US and European, so check Australian sellers and prices yourself.",
+    "category": "Trends",
+    "source_url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2027-01-03-back-market-and-swappa-see-used-device-sales-surge",
+    "edition_published": "2027-01-03T01:20:00+10:30"
+  },
+  {
+    "headline": "Anthropic adds widgets, desktop apps and dictation to Claude",
+    "summary": "Engadget reports that Anthropic has added custom phone widgets, installable desktop apps and Quick Write dictation to Claude. Widgets launched in beta, an early test version, on 14 December 2026 for Pro, Max and Ultra plans. Desktop apps work on Mac, Windows and Linux across all plans, including Free, while Quick Write is not yet on Team or Enterprise. A background-aware voice mode lets Claude keep working while you keep talking.",
+    "why_it_matters": "If your team uses Claude, check which plan you're on, since Quick Write isn't on Team or Enterprise yet and these features are still in beta.",
+    "category": "Applications",
+    "source_url": "https://www.engadget.com/2357370/unique-claude-ai-features-should-be-using/",
+    "source_name": "Engadget",
+    "also_reported_by": [],
+    "slug": "2027-01-03-anthropic-adds-widgets-desktop-apps-and-dictation-to-claude",
+    "edition_published": "2027-01-03T01:20:00+10:30"
+  },
+  {
+    "headline": "Fashion leans into worn-in looks as AI backlash grows",
+    "summary": "Clothes that look lived-in, with creases, scuffs and visible repair, are set to be one of 2027's biggest fashion trends, the Guardian reports. Fashion writer Chloe Mac Donnell says the look is fuelled by a wider backlash against AI and deepfakes, which makes human-made clothing more desirable. McKinsey and Business of Fashion's annual State of Fashion report names the \"human touch\" as a key 2027 industry theme. Nearly a third of shoppers in the US, UK and China now rank craftsmanship among their top three deciding factors when buying from a brand.",
+    "why_it_matters": "If you sell clothing or accessories, nearly a third of shoppers in the US, UK and China weigh craftsmanship, so explain how your products are made, not just what they cost. Australian figures weren't given.",
+    "category": "Trends",
+    "source_url": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
+    "source_name": "The Guardian",
+    "also_reported_by": [],
+    "slug": "2027-01-03-fashion-leans-into-worn-in-looks-as-ai-backlash-grows",
+    "edition_published": "2027-01-03T01:20:00+10:30"
+  },
+  {
+    "headline": "River AI releases open-weight River-1-Base, trained in weeks",
+    "summary": "US startup River AI has released River-1-Base, an open-weight model whose weights are available to download from Hugging Face. It has a million-token context window, meaning it can take in very long inputs, and 2.66 trillion parameters, the settings a model learns in training, with 52.8 billion active at a time. According to CEO Igor Babuschkin, four people trained it from scratch in a few weeks on 2,304 Nvidia GB300 chips, on hardware costing under US$8 million. River AI says it recorded the lowest loss of any open model it tested on unseen code, a result not independently verified.",
+    "why_it_matters": "If you build tools on open AI models, this is one to watch, though it's raw technology for developers rather than a ready-made app. Licence terms weren't covered in the reports, so check before using it with customer data.",
+    "category": "New models",
+    "source_url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+    "source_name": "The Decoder",
+    "also_reported_by": [],
+    "slug": "2027-01-03-river-ai-releases-open-weight-river-1-base-trained-in-weeks",
+    "edition_published": "2027-01-03T01:20:00+10:30"
+  }
+]
